@@ -1,0 +1,291 @@
+{
+ "language": "JA",
+ "level": "A1",
+ "sentences": [
+  {
+   "id": "JA-A1-0001",
+   "text": "ありがとうございます。",
+   "translation": "감사합니다.",
+   "pronunciation": "ありがとうございます (arigatou gozaimasu)",
+   "situation": "고마움을 전할 때",
+   "topic": "manners",
+   "words": [
+    {
+     "word": "ありがとう",
+     "meaning": "고마워",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0002",
+   "text": "すみません。",
+   "translation": "실례합니다. / 죄송합니다.",
+   "pronunciation": "すみません (sumimasen)",
+   "situation": "말을 걸거나 가볍게 사과할 때",
+   "topic": "manners",
+   "words": [
+    {
+     "word": "すみません",
+     "meaning": "실례합니다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0003",
+   "text": "はじめまして。",
+   "translation": "처음 뵙겠습니다.",
+   "pronunciation": "はじめまして (hajimemashite)",
+   "situation": "처음 만난 사람에게 인사할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "はじめまして",
+     "meaning": "처음 뵙겠습니다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0004",
+   "text": "これはいくらですか。",
+   "translation": "이거 얼마예요?",
+   "pronunciation": "これはいくらですか (kore wa ikura desu ka)",
+   "situation": "가게에서 가격을 물을 때",
+   "topic": "shopping",
+   "words": [
+    {
+     "word": "いくら",
+     "meaning": "얼마",
+     "exam": false
+    },
+    {
+     "word": "これ",
+     "meaning": "이것",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0005",
+   "text": "トイレはどこですか。",
+   "translation": "화장실이 어디예요?",
+   "pronunciation": "トイレはどこですか (toire wa doko desu ka)",
+   "situation": "화장실 위치를 물을 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "どこ",
+     "meaning": "어디",
+     "exam": false
+    },
+    {
+     "word": "トイレ",
+     "meaning": "화장실",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0006",
+   "text": "水をください。",
+   "translation": "물 주세요.",
+   "pronunciation": "みずをください (mizu o kudasai)",
+   "situation": "식당에서 물을 부탁할 때",
+   "topic": "food",
+   "words": [
+    {
+     "word": "水",
+     "meaning": "물",
+     "exam": false
+    },
+    {
+     "word": "ください",
+     "meaning": "주세요",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0007",
+   "text": "おはようございます。",
+   "translation": "안녕하세요. (아침 인사)",
+   "pronunciation": "おはようございます (ohayou gozaimasu)",
+   "situation": "아침에 인사할 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "おはよう",
+     "meaning": "좋은 아침",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0008",
+   "text": "わかりません。",
+   "translation": "모르겠어요.",
+   "pronunciation": "わかりません (wakarimasen)",
+   "situation": "이해하지 못했을 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "わかる",
+     "meaning": "알다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0009",
+   "text": "おいしいです。",
+   "translation": "맛있어요.",
+   "pronunciation": "おいしいです (oishii desu)",
+   "situation": "음식이 맛있을 때",
+   "topic": "food",
+   "words": [
+    {
+     "word": "おいしい",
+     "meaning": "맛있다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0010",
+   "text": "お名前は何ですか。",
+   "translation": "성함이 어떻게 되세요?",
+   "pronunciation": "おなまえはなんですか (onamae wa nan desu ka)",
+   "situation": "상대 이름을 물을 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "名前",
+     "meaning": "이름",
+     "exam": false
+    },
+    {
+     "word": "何",
+     "meaning": "무엇",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0011",
+   "text": "また明日。",
+   "translation": "내일 또 봐요.",
+   "pronunciation": "またあした (mata ashita)",
+   "situation": "헤어지면서 인사할 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "また",
+     "meaning": "또",
+     "exam": false
+    },
+    {
+     "word": "明日",
+     "meaning": "내일",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0012",
+   "text": "大丈夫です。",
+   "translation": "괜찮아요.",
+   "pronunciation": "だいじょうぶです (daijoubu desu)",
+   "situation": "괜찮다고 답할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "大丈夫",
+     "meaning": "괜찮음",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0013",
+   "text": "駅はどこですか。",
+   "translation": "역이 어디예요?",
+   "pronunciation": "えきはどこですか (eki wa doko desu ka)",
+   "situation": "역 위치를 물을 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "駅",
+     "meaning": "역",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0014",
+   "text": "もう一度お願いします。",
+   "translation": "한 번 더 부탁드려요.",
+   "pronunciation": "もういちどおねがいします (mou ichido onegai shimasu)",
+   "situation": "다시 말해 달라고 할 때",
+   "topic": "study",
+   "words": [
+    {
+     "word": "もう一度",
+     "meaning": "한 번 더",
+     "exam": false
+    },
+    {
+     "word": "お願いします",
+     "meaning": "부탁합니다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A1-0015",
+   "text": "いただきます。",
+   "translation": "잘 먹겠습니다.",
+   "pronunciation": "いただきます (itadakimasu)",
+   "situation": "식사를 시작할 때",
+   "topic": "food",
+   "words": [
+    {
+     "word": "いただきます",
+     "meaning": "잘 먹겠습니다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  }
+ ]
+}

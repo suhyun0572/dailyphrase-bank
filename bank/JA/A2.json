@@ -1,0 +1,321 @@
+{
+ "language": "JA",
+ "level": "A2",
+ "sentences": [
+  {
+   "id": "JA-A2-0001",
+   "text": "ちょっと待ってください。",
+   "translation": "잠깐만 기다려 주세요.",
+   "pronunciation": "ちょっとまってください (chotto matte kudasai)",
+   "situation": "잠시 기다려 달라고 할 때",
+   "topic": "manners",
+   "words": [
+    {
+     "word": "待つ",
+     "meaning": "기다리다",
+     "exam": false
+    },
+    {
+     "word": "ちょっと",
+     "meaning": "잠깐",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0002",
+   "text": "週末は何をしますか。",
+   "translation": "주말에 뭐 해요?",
+   "pronunciation": "しゅうまつはなにをしますか (shuumatsu wa nani o shimasu ka)",
+   "situation": "주말 계획을 물을 때",
+   "topic": "plans",
+   "words": [
+    {
+     "word": "週末",
+     "meaning": "주말",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0003",
+   "text": "お会計をお願いします。",
+   "translation": "계산 부탁드려요.",
+   "pronunciation": "おかいけいをおねがいします (okaikei o onegai shimasu)",
+   "situation": "식당에서 계산할 때",
+   "topic": "food",
+   "words": [
+    {
+     "word": "会計",
+     "meaning": "계산",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0004",
+   "text": "頭が痛いです。",
+   "translation": "머리가 아파요.",
+   "pronunciation": "あたまがいたいです (atama ga itai desu)",
+   "situation": "몸 상태를 말할 때",
+   "topic": "health",
+   "words": [
+    {
+     "word": "頭",
+     "meaning": "머리",
+     "exam": false
+    },
+    {
+     "word": "痛い",
+     "meaning": "아프다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0005",
+   "text": "ここから駅までどのくらいかかりますか。",
+   "translation": "여기서 역까지 얼마나 걸려요?",
+   "pronunciation": "ここからえきまでどのくらいかかりますか (koko kara eki made dono kurai kakarimasu ka)",
+   "situation": "이동 시간을 물을 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "かかる",
+     "meaning": "(시간이) 걸리다",
+     "exam": false
+    },
+    {
+     "word": "どのくらい",
+     "meaning": "얼마나",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0006",
+   "text": "もっと大きいサイズはありますか。",
+   "translation": "더 큰 사이즈 있어요?",
+   "pronunciation": "もっとおおきいサイズはありますか (motto ookii saizu wa arimasu ka)",
+   "situation": "옷 가게에서 사이즈를 물을 때",
+   "topic": "shopping",
+   "words": [
+    {
+     "word": "大きい",
+     "meaning": "크다",
+     "exam": false
+    },
+    {
+     "word": "もっと",
+     "meaning": "더",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0007",
+   "text": "遅れてすみません。",
+   "translation": "늦어서 죄송해요.",
+   "pronunciation": "おくれてすみません (okurete sumimasen)",
+   "situation": "약속에 늦었을 때",
+   "topic": "manners",
+   "words": [
+    {
+     "word": "遅れる",
+     "meaning": "늦다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0008",
+   "text": "今朝は寝坊しました。",
+   "translation": "오늘 아침에 늦잠을 잤어요.",
+   "pronunciation": "けさはねぼうしました (kesa wa nebou shimashita)",
+   "situation": "늦잠 잤다고 말할 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "寝坊",
+     "meaning": "늦잠",
+     "exam": false
+    },
+    {
+     "word": "今朝",
+     "meaning": "오늘 아침",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0009",
+   "text": "あとでかけ直してもいいですか。",
+   "translation": "나중에 다시 전화해도 될까요?",
+   "pronunciation": "あとでかけなおしてもいいですか (ato de kakenaoshite mo ii desu ka)",
+   "situation": "통화하기 어려울 때",
+   "topic": "phone",
+   "words": [
+    {
+     "word": "かけ直す",
+     "meaning": "다시 걸다",
+     "exam": false
+    },
+    {
+     "word": "あとで",
+     "meaning": "나중에",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0010",
+   "text": "旅行が楽しみです。",
+   "translation": "여행이 기대돼요.",
+   "pronunciation": "りょこうがたのしみです (ryokou ga tanoshimi desu)",
+   "situation": "기대되는 일을 말할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "楽しみ",
+     "meaning": "기대",
+     "exam": false
+    },
+    {
+     "word": "旅行",
+     "meaning": "여행",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0011",
+   "text": "今、会社に向かっています。",
+   "translation": "지금 회사로 가는 중이에요.",
+   "pronunciation": "いま、かいしゃにむかっています (ima, kaisha ni mukatte imasu)",
+   "situation": "어디 가는 중인지 말할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "向かう",
+     "meaning": "향하다",
+     "exam": false
+    },
+    {
+     "word": "会社",
+     "meaning": "회사",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0012",
+   "text": "電気を消してくれますか。",
+   "translation": "불 좀 꺼 줄래요?",
+   "pronunciation": "でんきをけしてくれますか (denki o keshite kuremasu ka)",
+   "situation": "집에서 부탁할 때",
+   "topic": "home",
+   "words": [
+    {
+     "word": "消す",
+     "meaning": "끄다",
+     "exam": false
+    },
+    {
+     "word": "電気",
+     "meaning": "전등",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0013",
+   "text": "よく夕食のあとに散歩します。",
+   "translation": "저녁 먹고 자주 산책해요.",
+   "pronunciation": "よくゆうしょくのあとにさんぽします (yoku yuushoku no ato ni sanpo shimasu)",
+   "situation": "습관을 말할 때",
+   "topic": "hobbies",
+   "words": [
+    {
+     "word": "散歩",
+     "meaning": "산책",
+     "exam": false
+    },
+    {
+     "word": "夕食",
+     "meaning": "저녁 식사",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0014",
+   "text": "試験の勉強をしています。",
+   "translation": "시험 공부를 하고 있어요.",
+   "pronunciation": "しけんのべんきょうをしています (shiken no benkyou o shite imasu)",
+   "situation": "요즘 하는 일을 말할 때",
+   "topic": "study",
+   "words": [
+    {
+     "word": "試験",
+     "meaning": "시험",
+     "exam": true
+    },
+    {
+     "word": "勉強",
+     "meaning": "공부",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-A2-0015",
+   "text": "この席は空いていますか。",
+   "translation": "이 자리 비어 있어요?",
+   "pronunciation": "このせきはあいていますか (kono seki wa aite imasu ka)",
+   "situation": "빈자리인지 물을 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "席",
+     "meaning": "자리",
+     "exam": false
+    },
+    {
+     "word": "空く",
+     "meaning": "비다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  }
+ ]
+}

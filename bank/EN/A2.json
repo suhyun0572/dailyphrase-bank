@@ -1,0 +1,296 @@
+{
+ "language": "EN",
+ "level": "A2",
+ "sentences": [
+  {
+   "id": "EN-A2-0001",
+   "text": "What are you doing this weekend?",
+   "translation": "이번 주말에 뭐 해요?",
+   "pronunciation": "",
+   "situation": "주말 계획을 물을 때",
+   "topic": "plans",
+   "words": [
+    {
+     "word": "this weekend",
+     "meaning": "이번 주말",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0002",
+   "text": "Can I have the bill, please?",
+   "translation": "계산서 주시겠어요?",
+   "pronunciation": "",
+   "situation": "식당에서 계산할 때",
+   "topic": "food",
+   "words": [
+    {
+     "word": "bill",
+     "meaning": "계산서",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0003",
+   "text": "I woke up late this morning.",
+   "translation": "오늘 아침에 늦게 일어났어요.",
+   "pronunciation": "",
+   "situation": "늦잠 잤다고 말할 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "wake up",
+     "meaning": "일어나다",
+     "exam": false
+    },
+    {
+     "word": "late",
+     "meaning": "늦게",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0004",
+   "text": "How long does it take to get there?",
+   "translation": "거기까지 얼마나 걸려요?",
+   "pronunciation": "",
+   "situation": "이동 시간을 물을 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "take",
+     "meaning": "(시간이) 걸리다",
+     "exam": false
+    },
+    {
+     "word": "get there",
+     "meaning": "거기 도착하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0005",
+   "text": "Do you have this in a bigger size?",
+   "translation": "이거 더 큰 사이즈 있어요?",
+   "pronunciation": "",
+   "situation": "옷 가게에서 사이즈를 물을 때",
+   "topic": "shopping",
+   "words": [
+    {
+     "word": "bigger",
+     "meaning": "더 큰",
+     "exam": false
+    },
+    {
+     "word": "size",
+     "meaning": "사이즈",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0006",
+   "text": "I have a headache.",
+   "translation": "머리가 아파요.",
+   "pronunciation": "",
+   "situation": "몸 상태를 말할 때",
+   "topic": "health",
+   "words": [
+    {
+     "word": "headache",
+     "meaning": "두통",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0007",
+   "text": "Let's keep in touch.",
+   "translation": "계속 연락하고 지내요.",
+   "pronunciation": "",
+   "situation": "헤어질 때 연락하자고 할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "keep in touch",
+     "meaning": "연락하고 지내다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0008",
+   "text": "Can I call you back later?",
+   "translation": "나중에 다시 전화해도 돼요?",
+   "pronunciation": "",
+   "situation": "통화하기 어려울 때",
+   "topic": "phone",
+   "words": [
+    {
+     "word": "call back",
+     "meaning": "다시 전화하다",
+     "exam": false
+    },
+    {
+     "word": "later",
+     "meaning": "나중에",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0009",
+   "text": "I'm so excited about the trip.",
+   "translation": "여행이 정말 기대돼요.",
+   "pronunciation": "",
+   "situation": "기대되는 일을 말할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "excited",
+     "meaning": "신난, 기대되는",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0010",
+   "text": "I'm on my way to work.",
+   "translation": "출근하는 길이에요.",
+   "pronunciation": "",
+   "situation": "어디 가는 중인지 말할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "on my way",
+     "meaning": "가는 길에",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0011",
+   "text": "Could you turn off the light?",
+   "translation": "불 좀 꺼 줄래요?",
+   "pronunciation": "",
+   "situation": "집에서 부탁할 때",
+   "topic": "home",
+   "words": [
+    {
+     "word": "turn off",
+     "meaning": "끄다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0012",
+   "text": "I usually go for a walk after dinner.",
+   "translation": "저는 보통 저녁 먹고 산책해요.",
+   "pronunciation": "",
+   "situation": "습관을 말할 때",
+   "topic": "hobbies",
+   "words": [
+    {
+     "word": "usually",
+     "meaning": "보통",
+     "exam": false
+    },
+    {
+     "word": "go for a walk",
+     "meaning": "산책하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0013",
+   "text": "Sorry, I'm late.",
+   "translation": "늦어서 미안해요.",
+   "pronunciation": "",
+   "situation": "약속에 늦었을 때",
+   "topic": "manners",
+   "words": [
+    {
+     "word": "sorry",
+     "meaning": "미안한",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0014",
+   "text": "I'm studying for an exam.",
+   "translation": "시험 공부를 하고 있어요.",
+   "pronunciation": "",
+   "situation": "요즘 하는 일을 말할 때",
+   "topic": "study",
+   "words": [
+    {
+     "word": "exam",
+     "meaning": "시험",
+     "exam": true
+    },
+    {
+     "word": "study for",
+     "meaning": "~을 위해 공부하다",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A2-0015",
+   "text": "Is this seat taken?",
+   "translation": "이 자리 주인 있어요?",
+   "pronunciation": "",
+   "situation": "빈자리인지 물을 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "seat",
+     "meaning": "자리",
+     "exam": false
+    },
+    {
+     "word": "taken",
+     "meaning": "차지된",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  }
+ ]
+}

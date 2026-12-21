@@ -1,0 +1,311 @@
+{
+ "language": "JA",
+ "level": "C2",
+ "sentences": [
+  {
+   "id": "JA-C2-0001",
+   "text": "その理屈は筋が通りません。",
+   "translation": "그 논리는 앞뒤가 맞지 않아요.",
+   "pronunciation": "そのりくつはすじがとおりません (sono rikutsu wa suji ga toorimasen)",
+   "situation": "논리의 허점을 지적할 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "筋が通る",
+     "meaning": "이치에 맞다",
+     "exam": false
+    },
+    {
+     "word": "理屈",
+     "meaning": "논리",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0002",
+   "text": "もはや重箱の隅をつつくような議論になっています。",
+   "translation": "이제는 사소한 걸 캐는 논의가 되어 버렸어요.",
+   "pronunciation": "もはやじゅうばこのすみをつつくようなぎろんになっています (mohaya juubako no sumi o tsutsuku you na giron ni natte imasu)",
+   "situation": "논의가 지나치게 세세해졌을 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "重箱の隅をつつく",
+     "meaning": "시시콜콜 따지다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0003",
+   "text": "心配でいても立ってもいられませんでした。",
+   "translation": "걱정돼서 안절부절못했어요.",
+   "pronunciation": "しんぱいでいてもたってもいられませんでした (shinpai de ite mo tatte mo iraremasen deshita)",
+   "situation": "크게 걱정했던 일을 말할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "いても立ってもいられない",
+     "meaning": "안절부절못하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0004",
+   "text": "報告書は景気の先行きに厳しい見方を示しています。",
+   "translation": "보고서는 경기 전망에 대해 어두운 시각을 보이고 있어요.",
+   "pronunciation": "ほうこくしょはけいきのさきゆきにきびしいみかたをしめしています (houkokusho wa keiki no sakiyuki ni kibishii mikata o shimeshite imasu)",
+   "situation": "보고서 내용을 요약할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "先行き",
+     "meaning": "전망",
+     "exam": true
+    },
+    {
+     "word": "景気",
+     "meaning": "경기",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0005",
+   "text": "彼は褒めるふりをして、遠回しに批判していました。",
+   "translation": "그는 칭찬하는 척하면서 에둘러 비판하고 있었어요.",
+   "pronunciation": "かれはほめるふりをして、とおまわしにひはんしていました (kare wa homeru furi o shite, toomawashi ni hihan shite imashita)",
+   "situation": "에둘러 비판하는 태도를 말할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "遠回し",
+     "meaning": "에두름",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0006",
+   "text": "その区別は、控えめに言っても根拠が薄弱です。",
+   "translation": "그 구분은 좋게 말해도 근거가 빈약해요.",
+   "pronunciation": "そのくべつは、ひかえめにいってもこんきょがはくじゃくです (sono kubetsu wa, hikaeme ni itte mo konkyo ga hakujaku desu)",
+   "situation": "구분이 설득력 없다고 할 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "薄弱",
+     "meaning": "박약",
+     "exam": true
+    },
+    {
+     "word": "控えめに言っても",
+     "meaning": "좋게 말해도",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0007",
+   "text": "角を矯めて牛を殺すことにならないようにしましょう。",
+   "translation": "작은 흠을 고치려다 전체를 망치지 않도록 하죠.",
+   "pronunciation": "つのをためてうしをころすことにならないようにしましょう (tsuno o tamete ushi o korosu koto ni naranai you ni shimashou)",
+   "situation": "전부 뜯어고치자는 의견에 반대할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "角を矯めて牛を殺す",
+     "meaning": "작은 결점을 고치려다 전체를 망치다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0008",
+   "text": "彼女の一言が、痛いところを突きました。",
+   "translation": "그녀의 한마디가 아픈 데를 찔렀어요.",
+   "pronunciation": "かのじょのひとことが、いたいところをつきました (kanojo no hitokoto ga, itai tokoro o tsukimashita)",
+   "situation": "어떤 말에 예민하게 반응했을 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "痛いところを突く",
+     "meaning": "아픈 곳을 찌르다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0009",
+   "text": "その措置には懐疑的な声が相次ぎました。",
+   "translation": "그 조치에는 회의적인 목소리가 잇따랐어요.",
+   "pronunciation": "そのそちにはかいぎてきなこえがあいつぎました (sono sochi ni wa kaigiteki na koe ga aitsugimashita)",
+   "situation": "여론을 전할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "懐疑的",
+     "meaning": "회의적",
+     "exam": true
+    },
+    {
+     "word": "相次ぐ",
+     "meaning": "잇따르다",
+     "exam": true
+    },
+    {
+     "word": "措置",
+     "meaning": "조치",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0010",
+   "text": "彼の文章は博識でありながら、嫌味がありません。",
+   "translation": "그의 글은 박식하면서도 거슬리는 데가 없어요.",
+   "pronunciation": "かれのぶんしょうははくしきでありながら、いやみがありません (kare no bunshou wa hakushiki de arinagara, iyami ga arimasen)",
+   "situation": "글의 문체를 평할 때",
+   "topic": "study",
+   "words": [
+    {
+     "word": "博識",
+     "meaning": "박식",
+     "exam": true
+    },
+    {
+     "word": "嫌味",
+     "meaning": "거슬림, 비아냥",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0011",
+   "text": "今さら議論しても詮無いことです。",
+   "translation": "이제 와서 논의해 봐야 소용없는 일이에요.",
+   "pronunciation": "いまさらぎろんしてもせんないことです (imasara giron shite mo sen nai koto desu)",
+   "situation": "이미 의미가 없어진 논점일 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "詮無い",
+     "meaning": "소용없다",
+     "exam": false
+    },
+    {
+     "word": "今さら",
+     "meaning": "이제 와서",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0012",
+   "text": "先方は承認をずるずると引き延ばしています。",
+   "translation": "상대측은 승인을 질질 끌고 있어요.",
+   "pronunciation": "せんぽうはしょうにんをずるずるとひきのばしています (senpou wa shounin o zuruzuru to hikinobashite imasu)",
+   "situation": "일이 일부러 늦어질 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "引き延ばす",
+     "meaning": "질질 끌다",
+     "exam": false
+    },
+    {
+     "word": "先方",
+     "meaning": "상대측",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0013",
+   "text": "あの人ならやりかねませんね。",
+   "translation": "그 사람이라면 그러고도 남죠.",
+   "pronunciation": "あのひとならやりかねませんね (ano hito nara yarikanemasen ne)",
+   "situation": "누가 그럴 법하다고 말할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "かねない",
+     "meaning": "~할지도 모른다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0014",
+   "text": "この判決は広範囲に波紋を広げる可能性があります。",
+   "translation": "이 판결은 넓은 범위에 파문을 일으킬 가능성이 있어요.",
+   "pronunciation": "このはんけつはこうはんいにはもんをひろげるかのうせいがあります (kono hanketsu wa kouhan'i ni hamon o hirogeru kanousei ga arimasu)",
+   "situation": "판결의 영향을 전망할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "波紋",
+     "meaning": "파문",
+     "exam": true
+    },
+    {
+     "word": "判決",
+     "meaning": "판결",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C2-0015",
+   "text": "このプリンターには、ほとほと手を焼いています。",
+   "translation": "이 프린터 때문에 정말 애를 먹고 있어요.",
+   "pronunciation": "このプリンターには、ほとほとてをやいています (kono purintaa ni wa, hotohoto te o yaite imasu)",
+   "situation": "뭘 해도 해결이 안 될 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "手を焼く",
+     "meaning": "애를 먹다",
+     "exam": false
+    },
+    {
+     "word": "ほとほと",
+     "meaning": "몹시",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  }
+ ]
+}

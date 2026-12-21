@@ -1,0 +1,276 @@
+{
+ "language": "EN",
+ "level": "A1",
+ "sentences": [
+  {
+   "id": "EN-A1-0001",
+   "text": "What time is it?",
+   "translation": "지금 몇 시예요?",
+   "pronunciation": "",
+   "situation": "시간을 물을 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "what time",
+     "meaning": "몇 시",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0002",
+   "text": "I'd like some water, please.",
+   "translation": "물 좀 주세요.",
+   "pronunciation": "",
+   "situation": "식당에서 물을 부탁할 때",
+   "topic": "food",
+   "words": [
+    {
+     "word": "I'd like",
+     "meaning": "~을 원해요",
+     "exam": false
+    },
+    {
+     "word": "water",
+     "meaning": "물",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0003",
+   "text": "Excuse me.",
+   "translation": "실례합니다.",
+   "pronunciation": "",
+   "situation": "지나가거나 말을 걸 때",
+   "topic": "manners",
+   "words": [
+    {
+     "word": "excuse",
+     "meaning": "양해하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0004",
+   "text": "Where is the bathroom?",
+   "translation": "화장실이 어디예요?",
+   "pronunciation": "",
+   "situation": "화장실 위치를 물을 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "where",
+     "meaning": "어디",
+     "exam": false
+    },
+    {
+     "word": "bathroom",
+     "meaning": "화장실",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0005",
+   "text": "Nice to meet you.",
+   "translation": "만나서 반가워요.",
+   "pronunciation": "",
+   "situation": "처음 만난 사람에게 인사할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "meet",
+     "meaning": "만나다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0006",
+   "text": "How much is this?",
+   "translation": "이거 얼마예요?",
+   "pronunciation": "",
+   "situation": "가게에서 가격을 물을 때",
+   "topic": "shopping",
+   "words": [
+    {
+     "word": "how much",
+     "meaning": "얼마",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0007",
+   "text": "I'm tired.",
+   "translation": "피곤해요.",
+   "pronunciation": "",
+   "situation": "피곤하다고 말할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "tired",
+     "meaning": "피곤한",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0008",
+   "text": "See you tomorrow.",
+   "translation": "내일 봐요.",
+   "pronunciation": "",
+   "situation": "헤어지면서 인사할 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "tomorrow",
+     "meaning": "내일",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0009",
+   "text": "Thank you so much.",
+   "translation": "정말 고마워요.",
+   "pronunciation": "",
+   "situation": "고마움을 전할 때",
+   "topic": "manners",
+   "words": [
+    {
+     "word": "so much",
+     "meaning": "정말 많이",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0010",
+   "text": "I'm hungry.",
+   "translation": "배고파요.",
+   "pronunciation": "",
+   "situation": "배가 고플 때",
+   "topic": "food",
+   "words": [
+    {
+     "word": "hungry",
+     "meaning": "배고픈",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0011",
+   "text": "What's your name?",
+   "translation": "이름이 뭐예요?",
+   "pronunciation": "",
+   "situation": "상대 이름을 물을 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "name",
+     "meaning": "이름",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0012",
+   "text": "I don't know.",
+   "translation": "모르겠어요.",
+   "pronunciation": "",
+   "situation": "답을 모를 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "know",
+     "meaning": "알다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0013",
+   "text": "I need a taxi.",
+   "translation": "택시가 필요해요.",
+   "pronunciation": "",
+   "situation": "택시를 부탁할 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "need",
+     "meaning": "필요하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0014",
+   "text": "I'm at home.",
+   "translation": "저 집에 있어요.",
+   "pronunciation": "",
+   "situation": "어디 있는지 알려줄 때",
+   "topic": "home",
+   "words": [
+    {
+     "word": "at home",
+     "meaning": "집에",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-A1-0015",
+   "text": "Can you say that again?",
+   "translation": "다시 말해 줄래요?",
+   "pronunciation": "",
+   "situation": "못 알아들었을 때",
+   "topic": "study",
+   "words": [
+    {
+     "word": "again",
+     "meaning": "다시",
+     "exam": false
+    },
+    {
+     "word": "say",
+     "meaning": "말하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  }
+ ]
+}

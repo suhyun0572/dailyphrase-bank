@@ -1,0 +1,291 @@
+{
+ "language": "EN",
+ "level": "B2",
+ "sentences": [
+  {
+   "id": "EN-B2-0001",
+   "text": "Let's touch base early next week.",
+   "translation": "다음 주 초에 다시 얘기해요.",
+   "pronunciation": "",
+   "situation": "회의를 마치며 다음 논의를 잡을 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "touch base",
+     "meaning": "잠깐 연락해 상황을 확인하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0002",
+   "text": "I see where you're coming from, but I disagree.",
+   "translation": "무슨 말인지는 알겠지만 저는 생각이 달라요.",
+   "pronunciation": "",
+   "situation": "상대를 존중하며 반대할 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "where you're coming from",
+     "meaning": "당신의 입장",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0003",
+   "text": "I've been feeling a bit overwhelmed lately.",
+   "translation": "요즘 좀 벅차다고 느끼고 있어요.",
+   "pronunciation": "",
+   "situation": "일이 많아 힘들다고 털어놓을 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "overwhelmed",
+     "meaning": "압도된, 벅찬",
+     "exam": true
+    },
+    {
+     "word": "lately",
+     "meaning": "요즘",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0004",
+   "text": "We need to come up with a contingency plan.",
+   "translation": "비상 대책을 마련해야 해요.",
+   "pronunciation": "",
+   "situation": "위험에 대비하자고 할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "contingency",
+     "meaning": "만일의 사태",
+     "exam": true
+    },
+    {
+     "word": "come up with",
+     "meaning": "생각해 내다",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0005",
+   "text": "I didn't mean to put you on the spot.",
+   "translation": "곤란하게 하려던 건 아니었어요.",
+   "pronunciation": "",
+   "situation": "상대를 난처하게 했을 때 사과하며",
+   "topic": "social",
+   "words": [
+    {
+     "word": "put on the spot",
+     "meaning": "곤란하게 하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0006",
+   "text": "Let's play it by ear.",
+   "translation": "상황 봐 가면서 정해요.",
+   "pronunciation": "",
+   "situation": "계획을 미리 정하지 않을 때",
+   "topic": "plans",
+   "words": [
+    {
+     "word": "play it by ear",
+     "meaning": "그때그때 봐서 하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0007",
+   "text": "I ended up staying up all night.",
+   "translation": "결국 밤을 새웠어요.",
+   "pronunciation": "",
+   "situation": "의도와 달리 그렇게 됐을 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "end up",
+     "meaning": "결국 ~하게 되다",
+     "exam": false
+    },
+    {
+     "word": "stay up",
+     "meaning": "안 자고 깨어 있다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0008",
+   "text": "That's a fair point.",
+   "translation": "그건 일리 있는 말이에요.",
+   "pronunciation": "",
+   "situation": "상대 지적을 인정할 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "fair point",
+     "meaning": "타당한 지적",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0009",
+   "text": "I'll get back to you once I've looked into it.",
+   "translation": "알아본 뒤에 다시 연락드릴게요.",
+   "pronunciation": "",
+   "situation": "바로 답하기 어려울 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "get back to",
+     "meaning": "다시 연락하다",
+     "exam": false
+    },
+    {
+     "word": "look into",
+     "meaning": "알아보다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0010",
+   "text": "It was a bit of a rip-off, to be honest.",
+   "translation": "솔직히 좀 바가지였어요.",
+   "pronunciation": "",
+   "situation": "값이 지나치게 비쌌을 때",
+   "topic": "shopping",
+   "words": [
+    {
+     "word": "rip-off",
+     "meaning": "바가지",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0011",
+   "text": "I'm trying to cut down on caffeine.",
+   "translation": "카페인을 줄이려고 하고 있어요.",
+   "pronunciation": "",
+   "situation": "생활 습관을 말할 때",
+   "topic": "health",
+   "words": [
+    {
+     "word": "cut down on",
+     "meaning": "~을 줄이다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0012",
+   "text": "The new policy will be implemented next month.",
+   "translation": "새 정책은 다음 달부터 시행됩니다.",
+   "pronunciation": "",
+   "situation": "공지나 뉴스를 전할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "implement",
+     "meaning": "시행하다",
+     "exam": true
+    },
+    {
+     "word": "policy",
+     "meaning": "정책",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0013",
+   "text": "It really got on my nerves.",
+   "translation": "그게 정말 신경에 거슬렸어요.",
+   "pronunciation": "",
+   "situation": "짜증 났던 일을 말할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "get on one's nerves",
+     "meaning": "신경을 건드리다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0014",
+   "text": "We got stuck in traffic for two hours.",
+   "translation": "두 시간 동안 차가 막혀서 꼼짝 못 했어요.",
+   "pronunciation": "",
+   "situation": "늦은 이유를 설명할 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "get stuck",
+     "meaning": "갇히다",
+     "exam": false
+    },
+    {
+     "word": "traffic",
+     "meaning": "교통",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B2-0015",
+   "text": "I need to brush up on my presentation skills.",
+   "translation": "발표 실력을 다시 다듬어야 해요.",
+   "pronunciation": "",
+   "situation": "실력을 되살려야 할 때",
+   "topic": "study",
+   "words": [
+    {
+     "word": "brush up on",
+     "meaning": "다시 공부해 다듬다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  }
+ ]
+}

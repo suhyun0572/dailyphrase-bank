@@ -1,0 +1,281 @@
+{
+ "language": "EN",
+ "level": "B1",
+ "sentences": [
+  {
+   "id": "EN-B1-0001",
+   "text": "I'm running a bit late.",
+   "translation": "조금 늦을 것 같아요.",
+   "pronunciation": "",
+   "situation": "약속에 늦을 때 미리 알리면서",
+   "topic": "work",
+   "words": [
+    {
+     "word": "run late",
+     "meaning": "늦어지다",
+     "exam": false
+    },
+    {
+     "word": "a bit",
+     "meaning": "조금",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0002",
+   "text": "Let's grab a bite after work.",
+   "translation": "퇴근하고 간단하게 뭐 좀 먹을까요?",
+   "pronunciation": "",
+   "situation": "퇴근하며 가볍게 저녁을 제안할 때",
+   "topic": "food",
+   "words": [
+    {
+     "word": "grab a bite",
+     "meaning": "간단히 먹다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0003",
+   "text": "The deadline is fairly flexible, so don't rush.",
+   "translation": "마감은 꽤 여유가 있으니 서두르지 마세요.",
+   "pronunciation": "",
+   "situation": "일정에 여유가 있다고 안심시킬 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "flexible",
+     "meaning": "유연한",
+     "exam": true
+    },
+    {
+     "word": "deadline",
+     "meaning": "마감",
+     "exam": false
+    },
+    {
+     "word": "rush",
+     "meaning": "서두르다",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0004",
+   "text": "I'm not in the mood to go out tonight.",
+   "translation": "오늘 밤은 나갈 기분이 아니에요.",
+   "pronunciation": "",
+   "situation": "약속을 거절할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "in the mood",
+     "meaning": "~할 기분인",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0005",
+   "text": "Something came up, so I can't make it.",
+   "translation": "일이 생겨서 못 갈 것 같아요.",
+   "pronunciation": "",
+   "situation": "갑자기 약속을 취소할 때",
+   "topic": "plans",
+   "words": [
+    {
+     "word": "come up",
+     "meaning": "(일이) 생기다",
+     "exam": false
+    },
+    {
+     "word": "make it",
+     "meaning": "참석하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0006",
+   "text": "That makes sense.",
+   "translation": "그거 말 되네요.",
+   "pronunciation": "",
+   "situation": "상대 설명에 수긍할 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "make sense",
+     "meaning": "이치에 맞다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0007",
+   "text": "It's been ages since we last met.",
+   "translation": "우리 마지막으로 본 지 정말 오래됐네요.",
+   "pronunciation": "",
+   "situation": "오랜만에 만난 친구에게",
+   "topic": "social",
+   "words": [
+    {
+     "word": "ages",
+     "meaning": "아주 오랜 시간",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0008",
+   "text": "I'm just looking around, thanks.",
+   "translation": "그냥 둘러보는 중이에요, 감사합니다.",
+   "pronunciation": "",
+   "situation": "가게 점원이 도와주겠다고 할 때",
+   "topic": "shopping",
+   "words": [
+    {
+     "word": "look around",
+     "meaning": "둘러보다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0009",
+   "text": "I think I'm coming down with a cold.",
+   "translation": "감기에 걸리려나 봐요.",
+   "pronunciation": "",
+   "situation": "몸이 안 좋아지기 시작할 때",
+   "topic": "health",
+   "words": [
+    {
+     "word": "come down with",
+     "meaning": "(병에) 걸리다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0010",
+   "text": "Sorry, you're breaking up.",
+   "translation": "미안해요, 소리가 끊겨요.",
+   "pronunciation": "",
+   "situation": "통화 음질이 안 좋을 때",
+   "topic": "phone",
+   "words": [
+    {
+     "word": "break up",
+     "meaning": "(소리가) 끊기다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0011",
+   "text": "Could you give me a hand with this?",
+   "translation": "이것 좀 도와줄 수 있어요?",
+   "pronunciation": "",
+   "situation": "동료에게 도움을 청할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "give a hand",
+     "meaning": "도와주다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0012",
+   "text": "I completely lost track of time.",
+   "translation": "시간 가는 줄 전혀 몰랐어요.",
+   "pronunciation": "",
+   "situation": "늦은 이유를 말할 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "lose track of",
+     "meaning": "~을 놓치다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0013",
+   "text": "It depends on the situation.",
+   "translation": "상황에 따라 달라요.",
+   "pronunciation": "",
+   "situation": "한마디로 답하기 어려울 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "depend on",
+     "meaning": "~에 달려 있다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0014",
+   "text": "Is breakfast included in the price?",
+   "translation": "가격에 조식이 포함되어 있나요?",
+   "pronunciation": "",
+   "situation": "숙소를 예약할 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "included",
+     "meaning": "포함된",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-B1-0015",
+   "text": "I really appreciate your help.",
+   "translation": "도와주셔서 정말 감사해요.",
+   "pronunciation": "",
+   "situation": "정중하게 고마움을 전할 때",
+   "topic": "manners",
+   "words": [
+    {
+     "word": "appreciate",
+     "meaning": "감사히 여기다",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  }
+ ]
+}

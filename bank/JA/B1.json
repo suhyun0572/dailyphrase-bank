@@ -1,0 +1,286 @@
+{
+ "language": "JA",
+ "level": "B1",
+ "sentences": [
+  {
+   "id": "JA-B1-0001",
+   "text": "お疲れ様です。",
+   "translation": "수고하셨습니다.",
+   "pronunciation": "おつかれさまです (otsukaresama desu)",
+   "situation": "직장에서 동료에게 인사할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "お疲れ様",
+     "meaning": "수고",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0002",
+   "text": "少し遅れそうです。",
+   "translation": "조금 늦을 것 같아요.",
+   "pronunciation": "すこしおくれそうです (sukoshi okuresou desu)",
+   "situation": "늦을 것 같다고 미리 알릴 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "遅れる",
+     "meaning": "늦다",
+     "exam": false
+    },
+    {
+     "word": "少し",
+     "meaning": "조금",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0003",
+   "text": "急用ができて、行けなくなりました。",
+   "translation": "급한 일이 생겨서 못 가게 됐어요.",
+   "pronunciation": "きゅうようができて、いけなくなりました (kyuuyou ga dekite, ikenaku narimashita)",
+   "situation": "갑자기 약속을 취소할 때",
+   "topic": "plans",
+   "words": [
+    {
+     "word": "急用",
+     "meaning": "급한 용무",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0004",
+   "text": "なるほど、そういうことですね。",
+   "translation": "아, 그런 거군요.",
+   "pronunciation": "なるほど、そういうことですね (naruhodo, sou iu koto desu ne)",
+   "situation": "상대 설명에 수긍할 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "なるほど",
+     "meaning": "과연, 그렇군요",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0005",
+   "text": "久しぶりですね。お元気でしたか。",
+   "translation": "오랜만이네요. 잘 지내셨어요?",
+   "pronunciation": "ひさしぶりですね。おげんきでしたか (hisashiburi desu ne. ogenki deshita ka)",
+   "situation": "오랜만에 만났을 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "久しぶり",
+     "meaning": "오랜만",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0006",
+   "text": "見ているだけです。",
+   "translation": "그냥 보는 중이에요.",
+   "pronunciation": "みているだけです (mite iru dake desu)",
+   "situation": "점원이 말을 걸 때",
+   "topic": "shopping",
+   "words": [
+    {
+     "word": "だけ",
+     "meaning": "~뿐",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0007",
+   "text": "風邪をひいたみたいです。",
+   "translation": "감기에 걸린 것 같아요.",
+   "pronunciation": "かぜをひいたみたいです (kaze o hiita mitai desu)",
+   "situation": "몸이 안 좋을 때",
+   "topic": "health",
+   "words": [
+    {
+     "word": "風邪をひく",
+     "meaning": "감기에 걸리다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0008",
+   "text": "電波が悪くて、よく聞こえません。",
+   "translation": "신호가 안 좋아서 잘 안 들려요.",
+   "pronunciation": "でんぱがわるくて、よくきこえません (denpa ga warukute, yoku kikoemasen)",
+   "situation": "통화 음질이 안 좋을 때",
+   "topic": "phone",
+   "words": [
+    {
+     "word": "電波",
+     "meaning": "전파",
+     "exam": false
+    },
+    {
+     "word": "聞こえる",
+     "meaning": "들리다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0009",
+   "text": "ちょっと手伝ってもらえますか。",
+   "translation": "좀 도와주실 수 있어요?",
+   "pronunciation": "ちょっとてつだってもらえますか (chotto tetsudatte moraemasu ka)",
+   "situation": "동료에게 도움을 청할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "手伝う",
+     "meaning": "돕다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0010",
+   "text": "場合によります。",
+   "translation": "경우에 따라 달라요.",
+   "pronunciation": "ばあいによります (baai ni yorimasu)",
+   "situation": "한마디로 답하기 어려울 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "場合",
+     "meaning": "경우",
+     "exam": false
+    },
+    {
+     "word": "よる",
+     "meaning": "달려 있다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0011",
+   "text": "朝食は料金に含まれていますか。",
+   "translation": "조식이 요금에 포함되어 있나요?",
+   "pronunciation": "ちょうしょくはりょうきんにふくまれていますか (choushoku wa ryoukin ni fukumarete imasu ka)",
+   "situation": "숙소를 예약할 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "含む",
+     "meaning": "포함하다",
+     "exam": true
+    },
+    {
+     "word": "料金",
+     "meaning": "요금",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0012",
+   "text": "今日は出かける気分じゃないんです。",
+   "translation": "오늘은 나갈 기분이 아니에요.",
+   "pronunciation": "きょうはでかけるきぶんじゃないんです (kyou wa dekakeru kibun ja nain desu)",
+   "situation": "약속을 거절할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "気分",
+     "meaning": "기분",
+     "exam": false
+    },
+    {
+     "word": "出かける",
+     "meaning": "외출하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0013",
+   "text": "お手数をおかけします。",
+   "translation": "번거롭게 해 드려 죄송합니다.",
+   "pronunciation": "おてすうをおかけします (otesuu o okake shimasu)",
+   "situation": "부탁하면서 양해를 구할 때",
+   "topic": "manners",
+   "words": [
+    {
+     "word": "手数",
+     "meaning": "수고, 번거로움",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0014",
+   "text": "つい時間を忘れてしまいました。",
+   "translation": "그만 시간 가는 줄 몰랐어요.",
+   "pronunciation": "ついじかんをわすれてしまいました (tsui jikan o wasurete shimaimashita)",
+   "situation": "늦은 이유를 말할 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "つい",
+     "meaning": "그만, 무심코",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B1-0015",
+   "text": "仕事のあと、軽く食べに行きませんか。",
+   "translation": "퇴근하고 가볍게 먹으러 갈래요?",
+   "pronunciation": "しごとのあと、かるくたべにいきませんか (shigoto no ato, karuku tabe ni ikimasen ka)",
+   "situation": "퇴근 후 식사를 제안할 때",
+   "topic": "food",
+   "words": [
+    {
+     "word": "軽く",
+     "meaning": "가볍게",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "language": "EN",
+ "level": "C1",
+ "sentences": [
+  {
+   "id": "EN-C1-0001",
+   "text": "Let's not get bogged down in the details.",
+   "translation": "세부 사항에 너무 매이지 맙시다.",
+   "pronunciation": "",
+   "situation": "회의가 지엽적으로 흐를 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "get bogged down",
+     "meaning": "~에 발이 묶이다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0002",
+   "text": "That's a compelling argument, but it overlooks the cost.",
+   "translation": "설득력 있는 주장이지만 비용을 간과하고 있어요.",
+   "pronunciation": "",
+   "situation": "주장의 약점을 짚을 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "compelling",
+     "meaning": "설득력 있는",
+     "exam": true
+    },
+    {
+     "word": "overlook",
+     "meaning": "간과하다",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0003",
+   "text": "I can't quite put my finger on what's wrong.",
+   "translation": "뭐가 문제인지 딱 짚어 말하기가 어려워요.",
+   "pronunciation": "",
+   "situation": "막연한 불편함을 말할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "put one's finger on",
+     "meaning": "정확히 짚어내다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0004",
+   "text": "We should err on the side of caution.",
+   "translation": "신중한 쪽을 택하는 게 좋겠어요.",
+   "pronunciation": "",
+   "situation": "위험을 피하자고 할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "err on the side of",
+     "meaning": "~쪽으로 치우치다",
+     "exam": false
+    },
+    {
+     "word": "caution",
+     "meaning": "신중",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0005",
+   "text": "He tends to play devil's advocate in meetings.",
+   "translation": "그는 회의에서 일부러 반대 입장을 맡곤 해요.",
+   "pronunciation": "",
+   "situation": "누군가의 성향을 설명할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "devil's advocate",
+     "meaning": "일부러 반대 입장을 취하는 사람",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0006",
+   "text": "The findings are consistent with previous research.",
+   "translation": "그 결과는 이전 연구와 일치합니다.",
+   "pronunciation": "",
+   "situation": "연구 결과를 설명할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "consistent with",
+     "meaning": "~와 일치하는",
+     "exam": true
+    },
+    {
+     "word": "findings",
+     "meaning": "연구 결과",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0007",
+   "text": "I'd take that with a grain of salt.",
+   "translation": "그건 걸러서 듣는 게 좋겠어요.",
+   "pronunciation": "",
+   "situation": "정보가 미덥지 않을 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "take with a grain of salt",
+     "meaning": "곧이곧대로 믿지 않다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0008",
+   "text": "That decision set a troubling precedent.",
+   "translation": "그 결정은 우려스러운 선례를 남겼어요.",
+   "pronunciation": "",
+   "situation": "결정의 영향을 평가할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "precedent",
+     "meaning": "선례",
+     "exam": true
+    },
+    {
+     "word": "troubling",
+     "meaning": "우려스러운",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0009",
+   "text": "I've been meaning to get around to it.",
+   "translation": "그걸 하려고 계속 마음먹고 있었어요.",
+   "pronunciation": "",
+   "situation": "미뤄 둔 일을 말할 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "get around to",
+     "meaning": "(미루던 일을) 마침내 하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0010",
+   "text": "The news took me completely by surprise.",
+   "translation": "그 소식에 완전히 허를 찔렸어요.",
+   "pronunciation": "",
+   "situation": "예상 못 한 소식을 들었을 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "take by surprise",
+     "meaning": "허를 찌르다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0011",
+   "text": "Her explanation shed light on the issue.",
+   "translation": "그녀의 설명 덕분에 문제가 분명해졌어요.",
+   "pronunciation": "",
+   "situation": "설명이 도움이 됐을 때",
+   "topic": "study",
+   "words": [
+    {
+     "word": "shed light on",
+     "meaning": "~을 밝혀 주다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0012",
+   "text": "It's a trade-off between speed and accuracy.",
+   "translation": "속도와 정확성 사이의 절충 문제예요.",
+   "pronunciation": "",
+   "situation": "두 가지를 다 얻을 수 없을 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "trade-off",
+     "meaning": "절충, 맞교환",
+     "exam": true
+    },
+    {
+     "word": "accuracy",
+     "meaning": "정확성",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0013",
+   "text": "I'd rather not jump to conclusions.",
+   "translation": "성급하게 결론 내리고 싶지는 않아요.",
+   "pronunciation": "",
+   "situation": "판단을 미룰 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "jump to conclusions",
+     "meaning": "성급히 결론 내리다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0014",
+   "text": "She has a knack for putting people at ease.",
+   "translation": "그녀는 사람을 편안하게 해 주는 재주가 있어요.",
+   "pronunciation": "",
+   "situation": "누군가의 장점을 말할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "knack",
+     "meaning": "재주",
+     "exam": false
+    },
+    {
+     "word": "put at ease",
+     "meaning": "편안하게 하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C1-0015",
+   "text": "Inflation has eroded household purchasing power.",
+   "translation": "물가 상승이 가계의 구매력을 깎아 먹었어요.",
+   "pronunciation": "",
+   "situation": "경제 뉴스를 이야기할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "erode",
+     "meaning": "서서히 깎다",
+     "exam": true
+    },
+    {
+     "word": "purchasing power",
+     "meaning": "구매력",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  }
+ ]
+}

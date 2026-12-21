@@ -1,0 +1,97 @@
+@EN
+# A1
+A1|daily|What time is it?|지금 몇 시예요?||시간을 물을 때|what time=몇 시
+A1|food|I'd like some water, please.|물 좀 주세요.||식당에서 물을 부탁할 때|I'd like=~을 원해요;water=물
+A1|manners|Excuse me.|실례합니다.||지나가거나 말을 걸 때|excuse=양해하다
+A1|travel|Where is the bathroom?|화장실이 어디예요?||화장실 위치를 물을 때|where=어디;bathroom=화장실
+A1|social|Nice to meet you.|만나서 반가워요.||처음 만난 사람에게 인사할 때|meet=만나다
+A1|shopping|How much is this?|이거 얼마예요?||가게에서 가격을 물을 때|how much=얼마
+A1|feelings|I'm tired.|피곤해요.||피곤하다고 말할 때|tired=피곤한
+A1|daily|See you tomorrow.|내일 봐요.||헤어지면서 인사할 때|tomorrow=내일
+A1|manners|Thank you so much.|정말 고마워요.||고마움을 전할 때|so much=정말 많이
+A1|food|I'm hungry.|배고파요.||배가 고플 때|hungry=배고픈
+A1|social|What's your name?|이름이 뭐예요?||상대 이름을 물을 때|name=이름
+A1|daily|I don't know.|모르겠어요.||답을 모를 때|know=알다
+A1|travel|I need a taxi.|택시가 필요해요.||택시를 부탁할 때|need=필요하다
+A1|home|I'm at home.|저 집에 있어요.||어디 있는지 알려줄 때|at home=집에
+A1|study|Can you say that again?|다시 말해 줄래요?||못 알아들었을 때|again=다시;say=말하다
+# A2
+A2|plans|What are you doing this weekend?|이번 주말에 뭐 해요?||주말 계획을 물을 때|this weekend=이번 주말
+A2|food|Can I have the bill, please?|계산서 주시겠어요?||식당에서 계산할 때|bill=계산서
+A2|daily|I woke up late this morning.|오늘 아침에 늦게 일어났어요.||늦잠 잤다고 말할 때|wake up=일어나다;late=늦게
+A2|travel|How long does it take to get there?|거기까지 얼마나 걸려요?||이동 시간을 물을 때|take=(시간이) 걸리다;get there=거기 도착하다
+A2|shopping|Do you have this in a bigger size?|이거 더 큰 사이즈 있어요?||옷 가게에서 사이즈를 물을 때|bigger=더 큰;size=사이즈
+A2|health|I have a headache.|머리가 아파요.||몸 상태를 말할 때|headache=두통
+A2|social|Let's keep in touch.|계속 연락하고 지내요.||헤어질 때 연락하자고 할 때|keep in touch=연락하고 지내다
+A2|phone|Can I call you back later?|나중에 다시 전화해도 돼요?||통화하기 어려울 때|call back=다시 전화하다;later=나중에
+A2|feelings|I'm so excited about the trip.|여행이 정말 기대돼요.||기대되는 일을 말할 때|excited=신난, 기대되는
+A2|work|I'm on my way to work.|출근하는 길이에요.||어디 가는 중인지 말할 때|on my way=가는 길에
+A2|home|Could you turn off the light?|불 좀 꺼 줄래요?||집에서 부탁할 때|turn off=끄다
+A2|hobbies|I usually go for a walk after dinner.|저는 보통 저녁 먹고 산책해요.||습관을 말할 때|usually=보통;go for a walk=산책하다
+A2|manners|Sorry, I'm late.|늦어서 미안해요.||약속에 늦었을 때|sorry=미안한
+A2|study|I'm studying for an exam.|시험 공부를 하고 있어요.||요즘 하는 일을 말할 때|exam*=시험;study for=~을 위해 공부하다
+A2|travel|Is this seat taken?|이 자리 주인 있어요?||빈자리인지 물을 때|seat=자리;taken=차지된
+# B1
+B1|work|I'm running a bit late.|조금 늦을 것 같아요.||약속에 늦을 때 미리 알리면서|run late=늦어지다;a bit=조금
+B1|food|Let's grab a bite after work.|퇴근하고 간단하게 뭐 좀 먹을까요?||퇴근하며 가볍게 저녁을 제안할 때|grab a bite=간단히 먹다
+B1|work|The deadline is fairly flexible, so don't rush.|마감은 꽤 여유가 있으니 서두르지 마세요.||일정에 여유가 있다고 안심시킬 때|flexible*=유연한;deadline=마감;rush=서두르다
+B1|feelings|I'm not in the mood to go out tonight.|오늘 밤은 나갈 기분이 아니에요.||약속을 거절할 때|in the mood=~할 기분인
+B1|plans|Something came up, so I can't make it.|일이 생겨서 못 갈 것 같아요.||갑자기 약속을 취소할 때|come up=(일이) 생기다;make it=참석하다
+B1|opinions|That makes sense.|그거 말 되네요.||상대 설명에 수긍할 때|make sense=이치에 맞다
+B1|social|It's been ages since we last met.|우리 마지막으로 본 지 정말 오래됐네요.||오랜만에 만난 친구에게|ages=아주 오랜 시간
+B1|shopping|I'm just looking around, thanks.|그냥 둘러보는 중이에요, 감사합니다.||가게 점원이 도와주겠다고 할 때|look around=둘러보다
+B1|health|I think I'm coming down with a cold.|감기에 걸리려나 봐요.||몸이 안 좋아지기 시작할 때|come down with=(병에) 걸리다
+B1|phone|Sorry, you're breaking up.|미안해요, 소리가 끊겨요.||통화 음질이 안 좋을 때|break up=(소리가) 끊기다
+B1|work|Could you give me a hand with this?|이것 좀 도와줄 수 있어요?||동료에게 도움을 청할 때|give a hand=도와주다
+B1|daily|I completely lost track of time.|시간 가는 줄 전혀 몰랐어요.||늦은 이유를 말할 때|lose track of=~을 놓치다
+B1|opinions|It depends on the situation.|상황에 따라 달라요.||한마디로 답하기 어려울 때|depend on=~에 달려 있다
+B1|travel|Is breakfast included in the price?|가격에 조식이 포함되어 있나요?||숙소를 예약할 때|included*=포함된
+B1|manners|I really appreciate your help.|도와주셔서 정말 감사해요.||정중하게 고마움을 전할 때|appreciate*=감사히 여기다
+# B2
+B2|work|Let's touch base early next week.|다음 주 초에 다시 얘기해요.||회의를 마치며 다음 논의를 잡을 때|touch base=잠깐 연락해 상황을 확인하다
+B2|opinions|I see where you're coming from, but I disagree.|무슨 말인지는 알겠지만 저는 생각이 달라요.||상대를 존중하며 반대할 때|where you're coming from=당신의 입장
+B2|feelings|I've been feeling a bit overwhelmed lately.|요즘 좀 벅차다고 느끼고 있어요.||일이 많아 힘들다고 털어놓을 때|overwhelmed*=압도된, 벅찬;lately=요즘
+B2|work|We need to come up with a contingency plan.|비상 대책을 마련해야 해요.||위험에 대비하자고 할 때|contingency*=만일의 사태;come up with=생각해 내다
+B2|social|I didn't mean to put you on the spot.|곤란하게 하려던 건 아니었어요.||상대를 난처하게 했을 때 사과하며|put on the spot=곤란하게 하다
+B2|plans|Let's play it by ear.|상황 봐 가면서 정해요.||계획을 미리 정하지 않을 때|play it by ear=그때그때 봐서 하다
+B2|daily|I ended up staying up all night.|결국 밤을 새웠어요.||의도와 달리 그렇게 됐을 때|end up=결국 ~하게 되다;stay up=안 자고 깨어 있다
+B2|opinions|That's a fair point.|그건 일리 있는 말이에요.||상대 지적을 인정할 때|fair point=타당한 지적
+B2|work|I'll get back to you once I've looked into it.|알아본 뒤에 다시 연락드릴게요.||바로 답하기 어려울 때|get back to=다시 연락하다;look into=알아보다
+B2|shopping|It was a bit of a rip-off, to be honest.|솔직히 좀 바가지였어요.||값이 지나치게 비쌌을 때|rip-off=바가지
+B2|health|I'm trying to cut down on caffeine.|카페인을 줄이려고 하고 있어요.||생활 습관을 말할 때|cut down on=~을 줄이다
+B2|news|The new policy will be implemented next month.|새 정책은 다음 달부터 시행됩니다.||공지나 뉴스를 전할 때|implement*=시행하다;policy=정책
+B2|feelings|It really got on my nerves.|그게 정말 신경에 거슬렸어요.||짜증 났던 일을 말할 때|get on one's nerves=신경을 건드리다
+B2|travel|We got stuck in traffic for two hours.|두 시간 동안 차가 막혀서 꼼짝 못 했어요.||늦은 이유를 설명할 때|get stuck=갇히다;traffic=교통
+B2|study|I need to brush up on my presentation skills.|발표 실력을 다시 다듬어야 해요.||실력을 되살려야 할 때|brush up on=다시 공부해 다듬다
+# C1
+C1|work|Let's not get bogged down in the details.|세부 사항에 너무 매이지 맙시다.||회의가 지엽적으로 흐를 때|get bogged down=~에 발이 묶이다
+C1|opinions|That's a compelling argument, but it overlooks the cost.|설득력 있는 주장이지만 비용을 간과하고 있어요.||주장의 약점을 짚을 때|compelling*=설득력 있는;overlook*=간과하다
+C1|feelings|I can't quite put my finger on what's wrong.|뭐가 문제인지 딱 짚어 말하기가 어려워요.||막연한 불편함을 말할 때|put one's finger on=정확히 짚어내다
+C1|work|We should err on the side of caution.|신중한 쪽을 택하는 게 좋겠어요.||위험을 피하자고 할 때|err on the side of=~쪽으로 치우치다;caution=신중
+C1|social|He tends to play devil's advocate in meetings.|그는 회의에서 일부러 반대 입장을 맡곤 해요.||누군가의 성향을 설명할 때|devil's advocate=일부러 반대 입장을 취하는 사람
+C1|news|The findings are consistent with previous research.|그 결과는 이전 연구와 일치합니다.||연구 결과를 설명할 때|consistent with*=~와 일치하는;findings*=연구 결과
+C1|opinions|I'd take that with a grain of salt.|그건 걸러서 듣는 게 좋겠어요.||정보가 미덥지 않을 때|take with a grain of salt=곧이곧대로 믿지 않다
+C1|work|That decision set a troubling precedent.|그 결정은 우려스러운 선례를 남겼어요.||결정의 영향을 평가할 때|precedent*=선례;troubling=우려스러운
+C1|daily|I've been meaning to get around to it.|그걸 하려고 계속 마음먹고 있었어요.||미뤄 둔 일을 말할 때|get around to=(미루던 일을) 마침내 하다
+C1|feelings|The news took me completely by surprise.|그 소식에 완전히 허를 찔렸어요.||예상 못 한 소식을 들었을 때|take by surprise=허를 찌르다
+C1|study|Her explanation shed light on the issue.|그녀의 설명 덕분에 문제가 분명해졌어요.||설명이 도움이 됐을 때|shed light on=~을 밝혀 주다
+C1|opinions|It's a trade-off between speed and accuracy.|속도와 정확성 사이의 절충 문제예요.||두 가지를 다 얻을 수 없을 때|trade-off*=절충, 맞교환;accuracy=정확성
+C1|work|I'd rather not jump to conclusions.|성급하게 결론 내리고 싶지는 않아요.||판단을 미룰 때|jump to conclusions=성급히 결론 내리다
+C1|social|She has a knack for putting people at ease.|그녀는 사람을 편안하게 해 주는 재주가 있어요.||누군가의 장점을 말할 때|knack=재주;put at ease=편안하게 하다
+C1|news|Inflation has eroded household purchasing power.|물가 상승이 가계의 구매력을 깎아 먹었어요.||경제 뉴스를 이야기할 때|erode*=서서히 깎다;purchasing power*=구매력
+# C2
+C2|opinions|That argument doesn't hold water.|그 주장은 앞뒤가 맞지 않아요.||논리의 허점을 지적할 때|hold water=이치에 맞다
+C2|work|We're splitting hairs at this point.|이쯤 되면 사소한 걸 따지고 있는 거예요.||논의가 지나치게 세세해졌을 때|split hairs=시시콜콜 따지다
+C2|feelings|I was beside myself with worry.|걱정돼서 제정신이 아니었어요.||크게 걱정했던 일을 말할 때|beside oneself=제정신이 아닌
+C2|news|The report paints a bleak picture of the economy.|그 보고서는 경제를 암울하게 그리고 있어요.||보고서 내용을 요약할 때|bleak*=암울한;paint a picture=묘사하다
+C2|social|He damned the project with faint praise.|그는 마지못한 칭찬으로 그 프로젝트를 깎아내렸어요.||에둘러 비판하는 태도를 말할 때|damn with faint praise=칭찬하는 척 깎아내리다
+C2|opinions|The distinction is, at best, tenuous.|그 구분은 좋게 봐도 근거가 빈약해요.||구분이 설득력 없다고 할 때|tenuous*=빈약한;at best=잘해야
+C2|work|Let's not throw the baby out with the bathwater.|나쁜 것 버리려다 좋은 것까지 버리지는 맙시다.||전부 폐기하자는 의견에 반대할 때|throw the baby out with the bathwater=소중한 것까지 함께 버리다
+C2|feelings|Her remark struck a nerve.|그녀의 말이 아픈 데를 건드렸어요.||어떤 말에 예민하게 반응했을 때|strike a nerve=아픈 곳을 건드리다
+C2|news|The measure was met with widespread skepticism.|그 조치는 널리 회의적인 반응을 얻었어요.||여론을 전할 때|skepticism*=회의론;widespread=널리 퍼진
+C2|study|His writing is erudite without being pretentious.|그의 글은 박식하면서도 젠체하지 않아요.||글의 문체를 평할 때|erudite*=박식한;pretentious*=젠체하는
+C2|opinions|That's a moot point now.|그건 이제 따져 봐야 소용없는 문제예요.||이미 의미가 없어진 논점일 때|moot point=논의할 의미가 없는 문제
+C2|work|They've been dragging their feet on the approval.|그쪽에서 승인을 질질 끌고 있어요.||일이 일부러 늦어질 때|drag one's feet=일부러 꾸물거리다
+C2|social|I wouldn't put it past him.|그 사람이라면 그러고도 남아요.||누가 그럴 법하다고 말할 때|put it past=~가 그럴 리 없다고 여기다
+C2|news|The ruling could have far-reaching ramifications.|그 판결은 광범위한 파장을 낳을 수 있어요.||판결의 영향을 전망할 때|ramification*=파장, 결과;far-reaching=광범위한
+C2|daily|I'm at my wits' end with this printer.|이 프린터 때문에 어찌할 바를 모르겠어요.||뭘 해도 해결이 안 될 때|at one's wits' end=어찌할 바를 모르는

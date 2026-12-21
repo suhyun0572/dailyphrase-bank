@@ -1,0 +1,296 @@
+{
+ "language": "JA",
+ "level": "C1",
+ "sentences": [
+  {
+   "id": "JA-C1-0001",
+   "text": "細かい点にこだわりすぎないようにしましょう。",
+   "translation": "세세한 부분에 너무 매이지 않도록 하죠.",
+   "pronunciation": "こまかいてんにこだわりすぎないようにしましょう (komakai ten ni kodawarisuginai you ni shimashou)",
+   "situation": "회의가 지엽적으로 흐를 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "こだわる",
+     "meaning": "집착하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0002",
+   "text": "説得力はありますが、コストの面が見落とされています。",
+   "translation": "설득력은 있지만 비용 측면이 간과되어 있어요.",
+   "pronunciation": "せっとくりょくはありますが、コストのめんがみおとされています (settokuryoku wa arimasu ga, kosuto no men ga miotosarete imasu)",
+   "situation": "주장의 약점을 짚을 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "説得力",
+     "meaning": "설득력",
+     "exam": true
+    },
+    {
+     "word": "見落とす",
+     "meaning": "간과하다",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0003",
+   "text": "何が引っかかっているのか、うまく言葉にできません。",
+   "translation": "뭐가 마음에 걸리는지 말로 잘 표현이 안 돼요.",
+   "pronunciation": "なにがひっかかっているのか、うまくことばにできません (nani ga hikkakatte iru no ka, umaku kotoba ni dekimasen)",
+   "situation": "막연한 불편함을 말할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "引っかかる",
+     "meaning": "마음에 걸리다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0004",
+   "text": "ここは慎重を期したほうがいいでしょう。",
+   "translation": "여기서는 신중을 기하는 편이 좋겠습니다.",
+   "pronunciation": "ここはしんちょうをきしたほうがいいでしょう (koko wa shinchou o kishita hou ga ii deshou)",
+   "situation": "위험을 피하자고 할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "慎重を期す",
+     "meaning": "신중을 기하다",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0005",
+   "text": "この結果は従来の研究と一致しています。",
+   "translation": "이 결과는 기존 연구와 일치합니다.",
+   "pronunciation": "このけっかはじゅうらいのけんきゅうといっちしています (kono kekka wa juurai no kenkyuu to icchi shite imasu)",
+   "situation": "연구 결과를 설명할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "従来",
+     "meaning": "종래",
+     "exam": true
+    },
+    {
+     "word": "一致",
+     "meaning": "일치",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0006",
+   "text": "その話は鵜呑みにしないほうがいいですよ。",
+   "translation": "그 이야기는 곧이곧대로 믿지 않는 게 좋아요.",
+   "pronunciation": "そのはなしはうのみにしないほうがいいですよ (sono hanashi wa unomi ni shinai hou ga ii desu yo)",
+   "situation": "정보가 미덥지 않을 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "鵜呑みにする",
+     "meaning": "그대로 받아들이다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0007",
+   "text": "あの決定は悪い前例を作ってしまいました。",
+   "translation": "그 결정은 나쁜 선례를 만들고 말았어요.",
+   "pronunciation": "あのけっていはわるいぜんれいをつくってしまいました (ano kettei wa warui zenrei o tsukutte shimaimashita)",
+   "situation": "결정의 영향을 평가할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "前例",
+     "meaning": "전례",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0008",
+   "text": "ずっとやろうと思いつつ、後回しにしていました。",
+   "translation": "계속 해야지 하면서도 미뤄 두고 있었어요.",
+   "pronunciation": "ずっとやろうとおもいつつ、あとまわしにしていました (zutto yarou to omoitsutsu, atomawashi ni shite imashita)",
+   "situation": "미뤄 둔 일을 말할 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "後回し",
+     "meaning": "뒤로 미룸",
+     "exam": false
+    },
+    {
+     "word": "つつ",
+     "meaning": "~하면서도",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0009",
+   "text": "その知らせには不意を突かれました。",
+   "translation": "그 소식에는 허를 찔렸어요.",
+   "pronunciation": "そのしらせにはふいをつかれました (sono shirase ni wa fui o tsukaremashita)",
+   "situation": "예상 못 한 소식을 들었을 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "不意を突く",
+     "meaning": "허를 찌르다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0010",
+   "text": "速さと正確さは、どうしても両立しにくいものです。",
+   "translation": "속도와 정확성은 아무래도 양립하기 어려운 법이에요.",
+   "pronunciation": "はやさとせいかくさは、どうしてもりょうりつしにくいものです (hayasa to seikakusa wa, doushitemo ryouritsu shinikui mono desu)",
+   "situation": "두 가지를 다 얻기 어려울 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "両立",
+     "meaning": "양립",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0011",
+   "text": "結論を急ぐのは避けたいと思います。",
+   "translation": "결론을 서두르는 건 피하고 싶습니다.",
+   "pronunciation": "けつろんをいそぐのはさけたいとおもいます (ketsuron o isogu no wa saketai to omoimasu)",
+   "situation": "판단을 미룰 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "結論",
+     "meaning": "결론",
+     "exam": false
+    },
+    {
+     "word": "避ける",
+     "meaning": "피하다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0012",
+   "text": "彼女は場を和ませるのが上手です。",
+   "translation": "그녀는 분위기를 부드럽게 만드는 데 능해요.",
+   "pronunciation": "かのじょはばをなごませるのがじょうずです (kanojo wa ba o nagomaseru no ga jouzu desu)",
+   "situation": "누군가의 장점을 말할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "和ませる",
+     "meaning": "누그러뜨리다",
+     "exam": false
+    },
+    {
+     "word": "場",
+     "meaning": "자리, 분위기",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0013",
+   "text": "物価の上昇が家計を圧迫しています。",
+   "translation": "물가 상승이 가계를 압박하고 있어요.",
+   "pronunciation": "ぶっかのじょうしょうがかけいをあっぱくしています (bukka no joushou ga kakei o appaku shite imasu)",
+   "situation": "경제 뉴스를 이야기할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "圧迫",
+     "meaning": "압박",
+     "exam": true
+    },
+    {
+     "word": "物価",
+     "meaning": "물가",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0014",
+   "text": "彼の説明で、問題の背景がはっきりしました。",
+   "translation": "그의 설명으로 문제의 배경이 분명해졌어요.",
+   "pronunciation": "かれのせつめいで、もんだいのはいけいがはっきりしました (kare no setsumei de, mondai no haikei ga hakkiri shimashita)",
+   "situation": "설명이 도움이 됐을 때",
+   "topic": "study",
+   "words": [
+    {
+     "word": "背景",
+     "meaning": "배경",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-C1-0015",
+   "text": "差し支えなければ、理由を伺えますか。",
+   "translation": "괜찮으시다면 이유를 여쭤봐도 될까요?",
+   "pronunciation": "さしつかえなければ、りゆうをうかがえますか (sashitsukae nakereba, riyuu o ukagaemasu ka)",
+   "situation": "조심스럽게 물을 때",
+   "topic": "manners",
+   "words": [
+    {
+     "word": "差し支え",
+     "meaning": "지장",
+     "exam": true
+    },
+    {
+     "word": "伺う",
+     "meaning": "여쭙다",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  }
+ ]
+}

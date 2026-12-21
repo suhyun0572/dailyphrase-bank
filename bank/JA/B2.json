@@ -1,0 +1,291 @@
+{
+ "language": "JA",
+ "level": "B2",
+ "sentences": [
+  {
+   "id": "JA-B2-0001",
+   "text": "ご検討いただけますか。",
+   "translation": "검토해 주실 수 있을까요?",
+   "pronunciation": "ごけんとういただけますか (go-kentou itadakemasu ka)",
+   "situation": "업무에서 정중하게 부탁할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "検討",
+     "meaning": "검토",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0002",
+   "text": "確認してから、折り返しご連絡します。",
+   "translation": "확인한 뒤에 다시 연락드리겠습니다.",
+   "pronunciation": "かくにんしてから、おりかえしごれんらくします (kakunin shite kara, orikaeshi go-renraku shimasu)",
+   "situation": "바로 답하기 어려울 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "折り返し",
+     "meaning": "회신",
+     "exam": false
+    },
+    {
+     "word": "確認",
+     "meaning": "확인",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0003",
+   "text": "おっしゃることはわかりますが、私は少し違う考えです。",
+   "translation": "말씀은 알겠지만 저는 생각이 조금 달라요.",
+   "pronunciation": "おっしゃることはわかりますが、わたしはすこしちがうかんがえです (ossharu koto wa wakarimasu ga, watashi wa sukoshi chigau kangae desu)",
+   "situation": "정중하게 반대할 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "おっしゃる",
+     "meaning": "말씀하시다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0004",
+   "text": "最近、仕事に追われて余裕がありません。",
+   "translation": "요즘 일에 쫓겨서 여유가 없어요.",
+   "pronunciation": "さいきん、しごとにおわれてよゆうがありません (saikin, shigoto ni owarete yoyuu ga arimasen)",
+   "situation": "바쁘고 지쳤다고 말할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "追われる",
+     "meaning": "쫓기다",
+     "exam": false
+    },
+    {
+     "word": "余裕",
+     "meaning": "여유",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0005",
+   "text": "状況を見ながら決めましょう。",
+   "translation": "상황을 보면서 정하죠.",
+   "pronunciation": "じょうきょうをみながらきめましょう (joukyou o minagara kimemashou)",
+   "situation": "계획을 미리 정하지 않을 때",
+   "topic": "plans",
+   "words": [
+    {
+     "word": "状況",
+     "meaning": "상황",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0006",
+   "text": "結局、徹夜してしまいました。",
+   "translation": "결국 밤을 새우고 말았어요.",
+   "pronunciation": "けっきょく、てつやしてしまいました (kekkyoku, tetsuya shite shimaimashita)",
+   "situation": "의도와 달리 그렇게 됐을 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "徹夜",
+     "meaning": "밤샘",
+     "exam": false
+    },
+    {
+     "word": "結局",
+     "meaning": "결국",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0007",
+   "text": "念のため、もう一度確認させてください。",
+   "translation": "혹시 모르니 한 번 더 확인하겠습니다.",
+   "pronunciation": "ねんのため、もういちどかくにんさせてください (nen no tame, mou ichido kakunin sasete kudasai)",
+   "situation": "실수를 막으려고 재확인할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "念のため",
+     "meaning": "만일을 위해",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0008",
+   "text": "新しい制度は来月から実施されます。",
+   "translation": "새 제도는 다음 달부터 시행됩니다.",
+   "pronunciation": "あたらしいせいどはらいげつからじっしされます (atarashii seido wa raigetsu kara jisshi saremasu)",
+   "situation": "공지나 뉴스를 전할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "実施",
+     "meaning": "실시",
+     "exam": true
+    },
+    {
+     "word": "制度",
+     "meaning": "제도",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0009",
+   "text": "あの言い方にはちょっと腹が立ちました。",
+   "translation": "그 말투에는 좀 화가 났어요.",
+   "pronunciation": "あのいいかたにはちょっとはらがたちました (ano iikata ni wa chotto hara ga tachimashita)",
+   "situation": "기분 나빴던 일을 말할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "腹が立つ",
+     "meaning": "화가 나다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0010",
+   "text": "渋滞に巻き込まれて、二時間も動けませんでした。",
+   "translation": "교통 체증에 걸려서 두 시간이나 못 움직였어요.",
+   "pronunciation": "じゅうたいにまきこまれて、にじかんもうごけませんでした (juutai ni makikomarete, nijikan mo ugokemasen deshita)",
+   "situation": "늦은 이유를 설명할 때",
+   "topic": "travel",
+   "words": [
+    {
+     "word": "渋滞",
+     "meaning": "교통 체증",
+     "exam": true
+    },
+    {
+     "word": "巻き込まれる",
+     "meaning": "휘말리다",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0011",
+   "text": "カフェインを控えるようにしています。",
+   "translation": "카페인을 줄이려고 하고 있어요.",
+   "pronunciation": "カフェインをひかえるようにしています (kafein o hikaeru you ni shite imasu)",
+   "situation": "생활 습관을 말할 때",
+   "topic": "health",
+   "words": [
+    {
+     "word": "控える",
+     "meaning": "삼가다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0012",
+   "text": "お気持ちだけいただきます。",
+   "translation": "마음만 받겠습니다.",
+   "pronunciation": "おきもちだけいただきます (okimochi dake itadakimasu)",
+   "situation": "호의를 정중히 사양할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "気持ち",
+     "meaning": "마음",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0013",
+   "text": "それも一理ありますね。",
+   "translation": "그것도 일리가 있네요.",
+   "pronunciation": "それもいちりありますね (sore mo ichiri arimasu ne)",
+   "situation": "상대 지적을 인정할 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "一理ある",
+     "meaning": "일리가 있다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0014",
+   "text": "予定より少し前倒しで進めましょう。",
+   "translation": "예정보다 조금 앞당겨서 진행하죠.",
+   "pronunciation": "よていよりすこしまえだおしですすめましょう (yotei yori sukoshi maedaoshi de susumemashou)",
+   "situation": "일정을 당기자고 할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "前倒し",
+     "meaning": "앞당김",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "JA-B2-0015",
+   "text": "正直、少し割高だと思いました。",
+   "translation": "솔직히 좀 비싼 편이라고 생각했어요.",
+   "pronunciation": "しょうじき、すこしわりだかだとおもいました (shoujiki, sukoshi waridaka da to omoimashita)",
+   "situation": "값이 비싸다고 느꼈을 때",
+   "topic": "shopping",
+   "words": [
+    {
+     "word": "割高",
+     "meaning": "비교적 비쌈",
+     "exam": false
+    },
+    {
+     "word": "正直",
+     "meaning": "솔직히",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  }
+ ]
+}

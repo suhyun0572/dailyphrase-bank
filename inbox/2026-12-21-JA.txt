@@ -1,0 +1,97 @@
+@JA
+# A1
+A1|manners|ありがとうございます。|감사합니다.|ありがとうございます (arigatou gozaimasu)|고마움을 전할 때|ありがとう=고마워
+A1|manners|すみません。|실례합니다. / 죄송합니다.|すみません (sumimasen)|말을 걸거나 가볍게 사과할 때|すみません=실례합니다
+A1|social|はじめまして。|처음 뵙겠습니다.|はじめまして (hajimemashite)|처음 만난 사람에게 인사할 때|はじめまして=처음 뵙겠습니다
+A1|shopping|これはいくらですか。|이거 얼마예요?|これはいくらですか (kore wa ikura desu ka)|가게에서 가격을 물을 때|いくら=얼마;これ=이것
+A1|travel|トイレはどこですか。|화장실이 어디예요?|トイレはどこですか (toire wa doko desu ka)|화장실 위치를 물을 때|どこ=어디;トイレ=화장실
+A1|food|水をください。|물 주세요.|みずをください (mizu o kudasai)|식당에서 물을 부탁할 때|水=물;ください=주세요
+A1|daily|おはようございます。|안녕하세요. (아침 인사)|おはようございます (ohayou gozaimasu)|아침에 인사할 때|おはよう=좋은 아침
+A1|daily|わかりません。|모르겠어요.|わかりません (wakarimasen)|이해하지 못했을 때|わかる=알다
+A1|food|おいしいです。|맛있어요.|おいしいです (oishii desu)|음식이 맛있을 때|おいしい=맛있다
+A1|social|お名前は何ですか。|성함이 어떻게 되세요?|おなまえはなんですか (onamae wa nan desu ka)|상대 이름을 물을 때|名前=이름;何=무엇
+A1|daily|また明日。|내일 또 봐요.|またあした (mata ashita)|헤어지면서 인사할 때|また=또;明日=내일
+A1|feelings|大丈夫です。|괜찮아요.|だいじょうぶです (daijoubu desu)|괜찮다고 답할 때|大丈夫=괜찮음
+A1|travel|駅はどこですか。|역이 어디예요?|えきはどこですか (eki wa doko desu ka)|역 위치를 물을 때|駅=역
+A1|study|もう一度お願いします。|한 번 더 부탁드려요.|もういちどおねがいします (mou ichido onegai shimasu)|다시 말해 달라고 할 때|もう一度=한 번 더;お願いします=부탁합니다
+A1|food|いただきます。|잘 먹겠습니다.|いただきます (itadakimasu)|식사를 시작할 때|いただきます=잘 먹겠습니다
+# A2
+A2|manners|ちょっと待ってください。|잠깐만 기다려 주세요.|ちょっとまってください (chotto matte kudasai)|잠시 기다려 달라고 할 때|待つ=기다리다;ちょっと=잠깐
+A2|plans|週末は何をしますか。|주말에 뭐 해요?|しゅうまつはなにをしますか (shuumatsu wa nani o shimasu ka)|주말 계획을 물을 때|週末=주말
+A2|food|お会計をお願いします。|계산 부탁드려요.|おかいけいをおねがいします (okaikei o onegai shimasu)|식당에서 계산할 때|会計=계산
+A2|health|頭が痛いです。|머리가 아파요.|あたまがいたいです (atama ga itai desu)|몸 상태를 말할 때|頭=머리;痛い=아프다
+A2|travel|ここから駅までどのくらいかかりますか。|여기서 역까지 얼마나 걸려요?|ここからえきまでどのくらいかかりますか (koko kara eki made dono kurai kakarimasu ka)|이동 시간을 물을 때|かかる=(시간이) 걸리다;どのくらい=얼마나
+A2|shopping|もっと大きいサイズはありますか。|더 큰 사이즈 있어요?|もっとおおきいサイズはありますか (motto ookii saizu wa arimasu ka)|옷 가게에서 사이즈를 물을 때|大きい=크다;もっと=더
+A2|manners|遅れてすみません。|늦어서 죄송해요.|おくれてすみません (okurete sumimasen)|약속에 늦었을 때|遅れる=늦다
+A2|daily|今朝は寝坊しました。|오늘 아침에 늦잠을 잤어요.|けさはねぼうしました (kesa wa nebou shimashita)|늦잠 잤다고 말할 때|寝坊=늦잠;今朝=오늘 아침
+A2|phone|あとでかけ直してもいいですか。|나중에 다시 전화해도 될까요?|あとでかけなおしてもいいですか (ato de kakenaoshite mo ii desu ka)|통화하기 어려울 때|かけ直す=다시 걸다;あとで=나중에
+A2|feelings|旅行が楽しみです。|여행이 기대돼요.|りょこうがたのしみです (ryokou ga tanoshimi desu)|기대되는 일을 말할 때|楽しみ=기대;旅行=여행
+A2|work|今、会社に向かっています。|지금 회사로 가는 중이에요.|いま、かいしゃにむかっています (ima, kaisha ni mukatte imasu)|어디 가는 중인지 말할 때|向かう=향하다;会社=회사
+A2|home|電気を消してくれますか。|불 좀 꺼 줄래요?|でんきをけしてくれますか (denki o keshite kuremasu ka)|집에서 부탁할 때|消す=끄다;電気=전등
+A2|hobbies|よく夕食のあとに散歩します。|저녁 먹고 자주 산책해요.|よくゆうしょくのあとにさんぽします (yoku yuushoku no ato ni sanpo shimasu)|습관을 말할 때|散歩=산책;夕食=저녁 식사
+A2|study|試験の勉強をしています。|시험 공부를 하고 있어요.|しけんのべんきょうをしています (shiken no benkyou o shite imasu)|요즘 하는 일을 말할 때|試験*=시험;勉強=공부
+A2|travel|この席は空いていますか。|이 자리 비어 있어요?|このせきはあいていますか (kono seki wa aite imasu ka)|빈자리인지 물을 때|席=자리;空く=비다
+# B1
+B1|work|お疲れ様です。|수고하셨습니다.|おつかれさまです (otsukaresama desu)|직장에서 동료에게 인사할 때|お疲れ様=수고
+B1|work|少し遅れそうです。|조금 늦을 것 같아요.|すこしおくれそうです (sukoshi okuresou desu)|늦을 것 같다고 미리 알릴 때|遅れる=늦다;少し=조금
+B1|plans|急用ができて、行けなくなりました。|급한 일이 생겨서 못 가게 됐어요.|きゅうようができて、いけなくなりました (kyuuyou ga dekite, ikenaku narimashita)|갑자기 약속을 취소할 때|急用=급한 용무
+B1|opinions|なるほど、そういうことですね。|아, 그런 거군요.|なるほど、そういうことですね (naruhodo, sou iu koto desu ne)|상대 설명에 수긍할 때|なるほど=과연, 그렇군요
+B1|social|久しぶりですね。お元気でしたか。|오랜만이네요. 잘 지내셨어요?|ひさしぶりですね。おげんきでしたか (hisashiburi desu ne. ogenki deshita ka)|오랜만에 만났을 때|久しぶり=오랜만
+B1|shopping|見ているだけです。|그냥 보는 중이에요.|みているだけです (mite iru dake desu)|점원이 말을 걸 때|だけ=~뿐
+B1|health|風邪をひいたみたいです。|감기에 걸린 것 같아요.|かぜをひいたみたいです (kaze o hiita mitai desu)|몸이 안 좋을 때|風邪をひく=감기에 걸리다
+B1|phone|電波が悪くて、よく聞こえません。|신호가 안 좋아서 잘 안 들려요.|でんぱがわるくて、よくきこえません (denpa ga warukute, yoku kikoemasen)|통화 음질이 안 좋을 때|電波=전파;聞こえる=들리다
+B1|work|ちょっと手伝ってもらえますか。|좀 도와주실 수 있어요?|ちょっとてつだってもらえますか (chotto tetsudatte moraemasu ka)|동료에게 도움을 청할 때|手伝う=돕다
+B1|opinions|場合によります。|경우에 따라 달라요.|ばあいによります (baai ni yorimasu)|한마디로 답하기 어려울 때|場合=경우;よる=달려 있다
+B1|travel|朝食は料金に含まれていますか。|조식이 요금에 포함되어 있나요?|ちょうしょくはりょうきんにふくまれていますか (choushoku wa ryoukin ni fukumarete imasu ka)|숙소를 예약할 때|含む*=포함하다;料金=요금
+B1|feelings|今日は出かける気分じゃないんです。|오늘은 나갈 기분이 아니에요.|きょうはでかけるきぶんじゃないんです (kyou wa dekakeru kibun ja nain desu)|약속을 거절할 때|気分=기분;出かける=외출하다
+B1|manners|お手数をおかけします。|번거롭게 해 드려 죄송합니다.|おてすうをおかけします (otesuu o okake shimasu)|부탁하면서 양해를 구할 때|手数*=수고, 번거로움
+B1|daily|つい時間を忘れてしまいました。|그만 시간 가는 줄 몰랐어요.|ついじかんをわすれてしまいました (tsui jikan o wasurete shimaimashita)|늦은 이유를 말할 때|つい=그만, 무심코
+B1|food|仕事のあと、軽く食べに行きませんか。|퇴근하고 가볍게 먹으러 갈래요?|しごとのあと、かるくたべにいきませんか (shigoto no ato, karuku tabe ni ikimasen ka)|퇴근 후 식사를 제안할 때|軽く=가볍게
+# B2
+B2|work|ご検討いただけますか。|검토해 주실 수 있을까요?|ごけんとういただけますか (go-kentou itadakemasu ka)|업무에서 정중하게 부탁할 때|検討*=검토
+B2|work|確認してから、折り返しご連絡します。|확인한 뒤에 다시 연락드리겠습니다.|かくにんしてから、おりかえしごれんらくします (kakunin shite kara, orikaeshi go-renraku shimasu)|바로 답하기 어려울 때|折り返し=회신;確認=확인
+B2|opinions|おっしゃることはわかりますが、私は少し違う考えです。|말씀은 알겠지만 저는 생각이 조금 달라요.|おっしゃることはわかりますが、わたしはすこしちがうかんがえです (ossharu koto wa wakarimasu ga, watashi wa sukoshi chigau kangae desu)|정중하게 반대할 때|おっしゃる=말씀하시다
+B2|feelings|最近、仕事に追われて余裕がありません。|요즘 일에 쫓겨서 여유가 없어요.|さいきん、しごとにおわれてよゆうがありません (saikin, shigoto ni owarete yoyuu ga arimasen)|바쁘고 지쳤다고 말할 때|追われる=쫓기다;余裕*=여유
+B2|plans|状況を見ながら決めましょう。|상황을 보면서 정하죠.|じょうきょうをみながらきめましょう (joukyou o minagara kimemashou)|계획을 미리 정하지 않을 때|状況=상황
+B2|daily|結局、徹夜してしまいました。|결국 밤을 새우고 말았어요.|けっきょく、てつやしてしまいました (kekkyoku, tetsuya shite shimaimashita)|의도와 달리 그렇게 됐을 때|徹夜=밤샘;結局=결국
+B2|work|念のため、もう一度確認させてください。|혹시 모르니 한 번 더 확인하겠습니다.|ねんのため、もういちどかくにんさせてください (nen no tame, mou ichido kakunin sasete kudasai)|실수를 막으려고 재확인할 때|念のため=만일을 위해
+B2|news|新しい制度は来月から実施されます。|새 제도는 다음 달부터 시행됩니다.|あたらしいせいどはらいげつからじっしされます (atarashii seido wa raigetsu kara jisshi saremasu)|공지나 뉴스를 전할 때|実施*=실시;制度*=제도
+B2|feelings|あの言い方にはちょっと腹が立ちました。|그 말투에는 좀 화가 났어요.|あのいいかたにはちょっとはらがたちました (ano iikata ni wa chotto hara ga tachimashita)|기분 나빴던 일을 말할 때|腹が立つ=화가 나다
+B2|travel|渋滞に巻き込まれて、二時間も動けませんでした。|교통 체증에 걸려서 두 시간이나 못 움직였어요.|じゅうたいにまきこまれて、にじかんもうごけませんでした (juutai ni makikomarete, nijikan mo ugokemasen deshita)|늦은 이유를 설명할 때|渋滞*=교통 체증;巻き込まれる=휘말리다
+B2|health|カフェインを控えるようにしています。|카페인을 줄이려고 하고 있어요.|カフェインをひかえるようにしています (kafein o hikaeru you ni shite imasu)|생활 습관을 말할 때|控える=삼가다
+B2|social|お気持ちだけいただきます。|마음만 받겠습니다.|おきもちだけいただきます (okimochi dake itadakimasu)|호의를 정중히 사양할 때|気持ち=마음
+B2|opinions|それも一理ありますね。|그것도 일리가 있네요.|それもいちりありますね (sore mo ichiri arimasu ne)|상대 지적을 인정할 때|一理ある=일리가 있다
+B2|work|予定より少し前倒しで進めましょう。|예정보다 조금 앞당겨서 진행하죠.|よていよりすこしまえだおしですすめましょう (yotei yori sukoshi maedaoshi de susumemashou)|일정을 당기자고 할 때|前倒し*=앞당김
+B2|shopping|正直、少し割高だと思いました。|솔직히 좀 비싼 편이라고 생각했어요.|しょうじき、すこしわりだかだとおもいました (shoujiki, sukoshi waridaka da to omoimashita)|값이 비싸다고 느꼈을 때|割高=비교적 비쌈;正直=솔직히
+# C1
+C1|work|細かい点にこだわりすぎないようにしましょう。|세세한 부분에 너무 매이지 않도록 하죠.|こまかいてんにこだわりすぎないようにしましょう (komakai ten ni kodawarisuginai you ni shimashou)|회의가 지엽적으로 흐를 때|こだわる=집착하다
+C1|opinions|説得力はありますが、コストの面が見落とされています。|설득력은 있지만 비용 측면이 간과되어 있어요.|せっとくりょくはありますが、コストのめんがみおとされています (settokuryoku wa arimasu ga, kosuto no men ga miotosarete imasu)|주장의 약점을 짚을 때|説得力*=설득력;見落とす*=간과하다
+C1|feelings|何が引っかかっているのか、うまく言葉にできません。|뭐가 마음에 걸리는지 말로 잘 표현이 안 돼요.|なにがひっかかっているのか、うまくことばにできません (nani ga hikkakatte iru no ka, umaku kotoba ni dekimasen)|막연한 불편함을 말할 때|引っかかる=마음에 걸리다
+C1|work|ここは慎重を期したほうがいいでしょう。|여기서는 신중을 기하는 편이 좋겠습니다.|ここはしんちょうをきしたほうがいいでしょう (koko wa shinchou o kishita hou ga ii deshou)|위험을 피하자고 할 때|慎重を期す*=신중을 기하다
+C1|news|この結果は従来の研究と一致しています。|이 결과는 기존 연구와 일치합니다.|このけっかはじゅうらいのけんきゅうといっちしています (kono kekka wa juurai no kenkyuu to icchi shite imasu)|연구 결과를 설명할 때|従来*=종래;一致=일치
+C1|opinions|その話は鵜呑みにしないほうがいいですよ。|그 이야기는 곧이곧대로 믿지 않는 게 좋아요.|そのはなしはうのみにしないほうがいいですよ (sono hanashi wa unomi ni shinai hou ga ii desu yo)|정보가 미덥지 않을 때|鵜呑みにする=그대로 받아들이다
+C1|work|あの決定は悪い前例を作ってしまいました。|그 결정은 나쁜 선례를 만들고 말았어요.|あのけっていはわるいぜんれいをつくってしまいました (ano kettei wa warui zenrei o tsukutte shimaimashita)|결정의 영향을 평가할 때|前例*=전례
+C1|daily|ずっとやろうと思いつつ、後回しにしていました。|계속 해야지 하면서도 미뤄 두고 있었어요.|ずっとやろうとおもいつつ、あとまわしにしていました (zutto yarou to omoitsutsu, atomawashi ni shite imashita)|미뤄 둔 일을 말할 때|後回し=뒤로 미룸;つつ=~하면서도
+C1|feelings|その知らせには不意を突かれました。|그 소식에는 허를 찔렸어요.|そのしらせにはふいをつかれました (sono shirase ni wa fui o tsukaremashita)|예상 못 한 소식을 들었을 때|不意を突く=허를 찌르다
+C1|opinions|速さと正確さは、どうしても両立しにくいものです。|속도와 정확성은 아무래도 양립하기 어려운 법이에요.|はやさとせいかくさは、どうしてもりょうりつしにくいものです (hayasa to seikakusa wa, doushitemo ryouritsu shinikui mono desu)|두 가지를 다 얻기 어려울 때|両立*=양립
+C1|work|結論を急ぐのは避けたいと思います。|결론을 서두르는 건 피하고 싶습니다.|けつろんをいそぐのはさけたいとおもいます (ketsuron o isogu no wa saketai to omoimasu)|판단을 미룰 때|結論=결론;避ける=피하다
+C1|social|彼女は場を和ませるのが上手です。|그녀는 분위기를 부드럽게 만드는 데 능해요.|かのじょはばをなごませるのがじょうずです (kanojo wa ba o nagomaseru no ga jouzu desu)|누군가의 장점을 말할 때|和ませる=누그러뜨리다;場=자리, 분위기
+C1|news|物価の上昇が家計を圧迫しています。|물가 상승이 가계를 압박하고 있어요.|ぶっかのじょうしょうがかけいをあっぱくしています (bukka no joushou ga kakei o appaku shite imasu)|경제 뉴스를 이야기할 때|圧迫*=압박;物価*=물가
+C1|study|彼の説明で、問題の背景がはっきりしました。|그의 설명으로 문제의 배경이 분명해졌어요.|かれのせつめいで、もんだいのはいけいがはっきりしました (kare no setsumei de, mondai no haikei ga hakkiri shimashita)|설명이 도움이 됐을 때|背景=배경
+C1|manners|差し支えなければ、理由を伺えますか。|괜찮으시다면 이유를 여쭤봐도 될까요?|さしつかえなければ、りゆうをうかがえますか (sashitsukae nakereba, riyuu o ukagaemasu ka)|조심스럽게 물을 때|差し支え*=지장;伺う=여쭙다
+# C2
+C2|opinions|その理屈は筋が通りません。|그 논리는 앞뒤가 맞지 않아요.|そのりくつはすじがとおりません (sono rikutsu wa suji ga toorimasen)|논리의 허점을 지적할 때|筋が通る=이치에 맞다;理屈=논리
+C2|work|もはや重箱の隅をつつくような議論になっています。|이제는 사소한 걸 캐는 논의가 되어 버렸어요.|もはやじゅうばこのすみをつつくようなぎろんになっています (mohaya juubako no sumi o tsutsuku you na giron ni natte imasu)|논의가 지나치게 세세해졌을 때|重箱の隅をつつく=시시콜콜 따지다
+C2|feelings|心配でいても立ってもいられませんでした。|걱정돼서 안절부절못했어요.|しんぱいでいてもたってもいられませんでした (shinpai de ite mo tatte mo iraremasen deshita)|크게 걱정했던 일을 말할 때|いても立ってもいられない=안절부절못하다
+C2|news|報告書は景気の先行きに厳しい見方を示しています。|보고서는 경기 전망에 대해 어두운 시각을 보이고 있어요.|ほうこくしょはけいきのさきゆきにきびしいみかたをしめしています (houkokusho wa keiki no sakiyuki ni kibishii mikata o shimeshite imasu)|보고서 내용을 요약할 때|先行き*=전망;景気*=경기
+C2|social|彼は褒めるふりをして、遠回しに批判していました。|그는 칭찬하는 척하면서 에둘러 비판하고 있었어요.|かれはほめるふりをして、とおまわしにひはんしていました (kare wa homeru furi o shite, toomawashi ni hihan shite imashita)|에둘러 비판하는 태도를 말할 때|遠回し=에두름
+C2|opinions|その区別は、控えめに言っても根拠が薄弱です。|그 구분은 좋게 말해도 근거가 빈약해요.|そのくべつは、ひかえめにいってもこんきょがはくじゃくです (sono kubetsu wa, hikaeme ni itte mo konkyo ga hakujaku desu)|구분이 설득력 없다고 할 때|薄弱*=박약;控えめに言っても=좋게 말해도
+C2|work|角を矯めて牛を殺すことにならないようにしましょう。|작은 흠을 고치려다 전체를 망치지 않도록 하죠.|つのをためてうしをころすことにならないようにしましょう (tsuno o tamete ushi o korosu koto ni naranai you ni shimashou)|전부 뜯어고치자는 의견에 반대할 때|角を矯めて牛を殺す=작은 결점을 고치려다 전체를 망치다
+C2|feelings|彼女の一言が、痛いところを突きました。|그녀의 한마디가 아픈 데를 찔렀어요.|かのじょのひとことが、いたいところをつきました (kanojo no hitokoto ga, itai tokoro o tsukimashita)|어떤 말에 예민하게 반응했을 때|痛いところを突く=아픈 곳을 찌르다
+C2|news|その措置には懐疑的な声が相次ぎました。|그 조치에는 회의적인 목소리가 잇따랐어요.|そのそちにはかいぎてきなこえがあいつぎました (sono sochi ni wa kaigiteki na koe ga aitsugimashita)|여론을 전할 때|懐疑的*=회의적;相次ぐ*=잇따르다;措置*=조치
+C2|study|彼の文章は博識でありながら、嫌味がありません。|그의 글은 박식하면서도 거슬리는 데가 없어요.|かれのぶんしょうははくしきでありながら、いやみがありません (kare no bunshou wa hakushiki de arinagara, iyami ga arimasen)|글의 문체를 평할 때|博識*=박식;嫌味=거슬림, 비아냥
+C2|opinions|今さら議論しても詮無いことです。|이제 와서 논의해 봐야 소용없는 일이에요.|いまさらぎろんしてもせんないことです (imasara giron shite mo sen nai koto desu)|이미 의미가 없어진 논점일 때|詮無い=소용없다;今さら=이제 와서
+C2|work|先方は承認をずるずると引き延ばしています。|상대측은 승인을 질질 끌고 있어요.|せんぽうはしょうにんをずるずるとひきのばしています (senpou wa shounin o zuruzuru to hikinobashite imasu)|일이 일부러 늦어질 때|引き延ばす=질질 끌다;先方=상대측
+C2|social|あの人ならやりかねませんね。|그 사람이라면 그러고도 남죠.|あのひとならやりかねませんね (ano hito nara yarikanemasen ne)|누가 그럴 법하다고 말할 때|かねない=~할지도 모른다
+C2|news|この判決は広範囲に波紋を広げる可能性があります。|이 판결은 넓은 범위에 파문을 일으킬 가능성이 있어요.|このはんけつはこうはんいにはもんをひろげるかのうせいがあります (kono hanketsu wa kouhan'i ni hamon o hirogeru kanousei ga arimasu)|판결의 영향을 전망할 때|波紋*=파문;判決*=판결
+C2|daily|このプリンターには、ほとほと手を焼いています。|이 프린터 때문에 정말 애를 먹고 있어요.|このプリンターには、ほとほとてをやいています (kono purintaa ni wa, hotohoto te o yaite imasu)|뭘 해도 해결이 안 될 때|手を焼く=애를 먹다;ほとほと=몹시

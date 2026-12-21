@@ -1,0 +1,286 @@
+{
+ "language": "EN",
+ "level": "C2",
+ "sentences": [
+  {
+   "id": "EN-C2-0001",
+   "text": "That argument doesn't hold water.",
+   "translation": "그 주장은 앞뒤가 맞지 않아요.",
+   "pronunciation": "",
+   "situation": "논리의 허점을 지적할 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "hold water",
+     "meaning": "이치에 맞다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0002",
+   "text": "We're splitting hairs at this point.",
+   "translation": "이쯤 되면 사소한 걸 따지고 있는 거예요.",
+   "pronunciation": "",
+   "situation": "논의가 지나치게 세세해졌을 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "split hairs",
+     "meaning": "시시콜콜 따지다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0003",
+   "text": "I was beside myself with worry.",
+   "translation": "걱정돼서 제정신이 아니었어요.",
+   "pronunciation": "",
+   "situation": "크게 걱정했던 일을 말할 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "beside oneself",
+     "meaning": "제정신이 아닌",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0004",
+   "text": "The report paints a bleak picture of the economy.",
+   "translation": "그 보고서는 경제를 암울하게 그리고 있어요.",
+   "pronunciation": "",
+   "situation": "보고서 내용을 요약할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "bleak",
+     "meaning": "암울한",
+     "exam": true
+    },
+    {
+     "word": "paint a picture",
+     "meaning": "묘사하다",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0005",
+   "text": "He damned the project with faint praise.",
+   "translation": "그는 마지못한 칭찬으로 그 프로젝트를 깎아내렸어요.",
+   "pronunciation": "",
+   "situation": "에둘러 비판하는 태도를 말할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "damn with faint praise",
+     "meaning": "칭찬하는 척 깎아내리다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0006",
+   "text": "The distinction is, at best, tenuous.",
+   "translation": "그 구분은 좋게 봐도 근거가 빈약해요.",
+   "pronunciation": "",
+   "situation": "구분이 설득력 없다고 할 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "tenuous",
+     "meaning": "빈약한",
+     "exam": true
+    },
+    {
+     "word": "at best",
+     "meaning": "잘해야",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0007",
+   "text": "Let's not throw the baby out with the bathwater.",
+   "translation": "나쁜 것 버리려다 좋은 것까지 버리지는 맙시다.",
+   "pronunciation": "",
+   "situation": "전부 폐기하자는 의견에 반대할 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "throw the baby out with the bathwater",
+     "meaning": "소중한 것까지 함께 버리다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0008",
+   "text": "Her remark struck a nerve.",
+   "translation": "그녀의 말이 아픈 데를 건드렸어요.",
+   "pronunciation": "",
+   "situation": "어떤 말에 예민하게 반응했을 때",
+   "topic": "feelings",
+   "words": [
+    {
+     "word": "strike a nerve",
+     "meaning": "아픈 곳을 건드리다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0009",
+   "text": "The measure was met with widespread skepticism.",
+   "translation": "그 조치는 널리 회의적인 반응을 얻었어요.",
+   "pronunciation": "",
+   "situation": "여론을 전할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "skepticism",
+     "meaning": "회의론",
+     "exam": true
+    },
+    {
+     "word": "widespread",
+     "meaning": "널리 퍼진",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0010",
+   "text": "His writing is erudite without being pretentious.",
+   "translation": "그의 글은 박식하면서도 젠체하지 않아요.",
+   "pronunciation": "",
+   "situation": "글의 문체를 평할 때",
+   "topic": "study",
+   "words": [
+    {
+     "word": "erudite",
+     "meaning": "박식한",
+     "exam": true
+    },
+    {
+     "word": "pretentious",
+     "meaning": "젠체하는",
+     "exam": true
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0011",
+   "text": "That's a moot point now.",
+   "translation": "그건 이제 따져 봐야 소용없는 문제예요.",
+   "pronunciation": "",
+   "situation": "이미 의미가 없어진 논점일 때",
+   "topic": "opinions",
+   "words": [
+    {
+     "word": "moot point",
+     "meaning": "논의할 의미가 없는 문제",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0012",
+   "text": "They've been dragging their feet on the approval.",
+   "translation": "그쪽에서 승인을 질질 끌고 있어요.",
+   "pronunciation": "",
+   "situation": "일이 일부러 늦어질 때",
+   "topic": "work",
+   "words": [
+    {
+     "word": "drag one's feet",
+     "meaning": "일부러 꾸물거리다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0013",
+   "text": "I wouldn't put it past him.",
+   "translation": "그 사람이라면 그러고도 남아요.",
+   "pronunciation": "",
+   "situation": "누가 그럴 법하다고 말할 때",
+   "topic": "social",
+   "words": [
+    {
+     "word": "put it past",
+     "meaning": "~가 그럴 리 없다고 여기다",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0014",
+   "text": "The ruling could have far-reaching ramifications.",
+   "translation": "그 판결은 광범위한 파장을 낳을 수 있어요.",
+   "pronunciation": "",
+   "situation": "판결의 영향을 전망할 때",
+   "topic": "news",
+   "words": [
+    {
+     "word": "ramification",
+     "meaning": "파장, 결과",
+     "exam": true
+    },
+    {
+     "word": "far-reaching",
+     "meaning": "광범위한",
+     "exam": false
+    }
+   ],
+   "challenge": true,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "EN-C2-0015",
+   "text": "I'm at my wits' end with this printer.",
+   "translation": "이 프린터 때문에 어찌할 바를 모르겠어요.",
+   "pronunciation": "",
+   "situation": "뭘 해도 해결이 안 될 때",
+   "topic": "daily",
+   "words": [
+    {
+     "word": "at one's wits' end",
+     "meaning": "어찌할 바를 모르는",
+     "exam": false
+    }
+   ],
+   "challenge": false,
+   "added": "2026-12-21"
+  }
+ ]
+}
